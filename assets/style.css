@@ -475,3 +475,4 @@ thead th{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var
 .hp-day .hp-amt{background:linear-gradient(90deg,#d9f1ff,#7cc8f5,#ffffff,#4fb0e8,#d9f1ff);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;text-shadow:0 0 28px rgba(110,190,240,.35);animation-delay:0s,.65s}
 .hp-day .hp-sub{color:#bfe4fa;font-size:.95rem;font-weight:600}
 @media (max-width:640px){.hp-day{flex:1 1 100%}}
+.plans{grid-template-columns:repeat(2,minmax(0,1fr))}.plan-day{grid-column:auto}@media (max-width:760px){.plans{grid-template-columns:1fr}}
