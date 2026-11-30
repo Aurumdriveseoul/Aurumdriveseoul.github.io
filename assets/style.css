@@ -443,3 +443,20 @@ thead th{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var
 .glance-list dt{font-weight:600;color:var(--gold-2)}
 .glance-list dd{margin:0;color:#d6d0c4;min-width:0}
 @media (max-width:600px){.glance-list div{grid-template-columns:1fr;gap:4px}}
+/* hero big prices */
+.hp-prices{display:flex;flex-wrap:wrap;gap:14px;margin:24px 0 4px;align-items:stretch}
+.hp-card{position:relative;display:flex;flex-direction:column;gap:2px;padding:14px 22px 12px;border-radius:18px;border:2px solid rgba(232,196,120,.75);background:rgba(13,14,17,.72);box-shadow:0 0 0 rgba(232,196,120,0);animation:hpGlow 2.6s ease-in-out infinite;overflow:hidden;min-width:150px}
+.hp-card::after{content:"";position:absolute;top:0;bottom:0;width:45%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,240,200,.28),transparent);transform:skewX(-20deg);animation:hpSweep 3.2s ease-in-out infinite}
+.hp-pre{border-color:#ffd56a;animation-delay:1.3s}
+.hp-pre::after{animation-delay:1.6s}
+.hp-name{font-weight:800;font-size:.95rem;letter-spacing:.08em;text-transform:uppercase;color:#fff}
+.hp-amt{font:900 clamp(2.6rem,6vw,3.6rem)/1 var(--f-logo);background:linear-gradient(90deg,#ffe8a3,#ffc93c,#fff3c4,#ffb800,#ffe8a3);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:hpShine 4s linear infinite,hpPop 2.6s ease-in-out infinite;display:inline-block;text-shadow:0 0 28px rgba(255,200,60,.35)}
+.hp-pre .hp-amt{animation-delay:0s,1.3s}
+.hp-reg{color:#c9c2b4;font-size:1rem;font-weight:600;text-decoration-color:#ff5a5a;text-decoration-thickness:2px}
+.hp-note{flex-basis:100%;margin:2px 0 0;color:#e7e1d4;font-weight:600;font-size:.92rem}
+@keyframes hpShine{to{background-position:-250% 0}}
+@keyframes hpPop{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@keyframes hpGlow{0%,100%{box-shadow:0 0 0 rgba(255,200,60,0)}50%{box-shadow:0 0 26px rgba(255,200,60,.55)}}
+@keyframes hpSweep{0%,55%{left:-60%}100%{left:130%}}
+@media (max-width:640px){.hp-card{min-width:0;flex:1 1 0;padding:12px 14px 10px}.hp-amt{font-size:2.5rem}}
+@media (prefers-reduced-motion:reduce){.hp-card,.hp-card::after,.hp-amt{animation:none}}
