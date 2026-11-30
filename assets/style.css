@@ -460,3 +460,13 @@ thead th{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var
 @keyframes hpSweep{0%,55%{left:-60%}100%{left:130%}}
 @media (max-width:640px){.hp-card{min-width:0;flex:1 1 0;padding:12px 14px 10px}.hp-amt{font-size:2.5rem}}
 @media (prefers-reduced-motion:reduce){.hp-card,.hp-card::after,.hp-amt{animation:none}}
+/* day trip plan */
+.plans{grid-template-columns:repeat(3,minmax(0,1fr))}
+.plan-day{background:linear-gradient(170deg,#14202a,#0d1217);border:1px solid rgba(110,180,220,.5)}
+.plan-day .plan-tag{color:#9fd3f0}
+.plan-day .price{background:linear-gradient(135deg,#bfe6ff,#6fb8e6 60%,#3d86b8);color:#0b1620}
+.plan-day .price-now{font-size:clamp(1.9rem,3.2vw,2.5rem)}
+.plan-day .ticks .ic{color:#7cc4ee}
+@media (max-width:1100px){.plans{grid-template-columns:1fr 1fr}.plan-day{grid-column:1/-1}}
+@media (max-width:760px){.plans{grid-template-columns:1fr}}
+.lang-ar .plan-day .price-now{display:block;text-align:right}
