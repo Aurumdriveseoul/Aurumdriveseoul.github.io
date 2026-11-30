@@ -470,3 +470,8 @@ thead th{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var
 @media (max-width:1100px){.plans{grid-template-columns:1fr 1fr}.plan-day{grid-column:1/-1}}
 @media (max-width:760px){.plans{grid-template-columns:1fr}}
 .lang-ar .plan-day .price-now{display:block;text-align:right}
+.hp-day{border-color:#8fd3ff;animation-delay:.65s}
+.hp-day::after{animation-delay:.8s}
+.hp-day .hp-amt{background:linear-gradient(90deg,#d9f1ff,#7cc8f5,#ffffff,#4fb0e8,#d9f1ff);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;text-shadow:0 0 28px rgba(110,190,240,.35);animation-delay:0s,.65s}
+.hp-day .hp-sub{color:#bfe4fa;font-size:.95rem;font-weight:600}
+@media (max-width:640px){.hp-day{flex:1 1 100%}}
