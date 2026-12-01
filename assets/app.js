@@ -195,3 +195,70 @@
     else show();
   });
 })();
+
+/* language picker: close on outside click / Escape */
+(function () {
+  var d = document.querySelector('.lang-pick');
+  if (!d) return;
+  document.addEventListener('click', function (e) { if (d.open && !d.contains(e.target)) d.open = false; });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') d.open = false; });
+})();
+
+/* showroom: game-style vehicle select on a turning ring */
+(function () {
+  var st = document.querySelector('.sr-stage');
+  if (!st) return;
+  var root = st.closest('.showroom'), track = st.querySelector('.sr-track');
+  var cars = [].slice.call(st.querySelectorAll('.sr-car'));
+  var panels = [].slice.call(root.querySelectorAll('.sr-panel'));
+  var dots = [].slice.call(root.querySelectorAll('.sr-dot'));
+  var n = cars.length, rot = 0, inView = false;
+  var mod = function (a) { return ((a % n) + n) % n; };
+  function render() {
+    root.style.setProperty('--rot', rot);
+    var a = mod(rot);
+    cars.forEach(function (c, i) {
+      var d = Math.min(mod(i - a), mod(a - i));
+      c.classList.toggle('is-active', d === 0);
+      c.classList.toggle('is-side', d === 1);
+      c.setAttribute('aria-hidden', d === 0 ? 'false' : 'true');
+    });
+    panels.forEach(function (p, i) { p.hidden = i !== a; });
+    dots.forEach(function (b, i) { if (i === a) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+  }
+  function go(step) { rot += step; render(); }
+  function goTo(i) {
+    var a = mod(rot), f = mod(i - a), b = mod(a - i);
+    go(f <= b ? f : -b);
+  }
+  root.querySelector('.sr-prev').addEventListener('click', function () { go(-1); });
+  root.querySelector('.sr-next').addEventListener('click', function () { go(1); });
+  cars.forEach(function (c, i) { c.addEventListener('click', function () { goTo(i); }); });
+  dots.forEach(function (b, i) { b.addEventListener('click', function () { goTo(i); }); });
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { inView = es[0].isIntersecting; }, { threshold: 0.4 }).observe(st);
+  }
+  document.addEventListener('keydown', function (e) {
+    var t = e.target, tag = t && t.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)) return;
+    if (!inView && !st.contains(t)) return;
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+  });
+  var x0 = null;
+  st.addEventListener('pointerdown', function (e) { x0 = e.clientX; });
+  st.addEventListener('pointerup', function (e) {
+    if (x0 === null) return;
+    var dx = e.clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1);
+  });
+  render();
+})();
+
+/* booking page: preselect the vehicle from #key */
+(function () {
+  var sel = document.querySelector('#book-form select[name="Vehicle"]');
+  if (!sel || !location.hash) return;
+  var o = sel.querySelector('option[data-key="' + location.hash.slice(1) + '"]');
+  if (o) sel.value = o.value;
+})();
