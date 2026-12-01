@@ -1,4 +1,17 @@
 (function () {
+  // Google Ads conversion tracking (booking request, WhatsApp, phone & other messengers)
+  var AW = 'AW-18511694016', L = { book: 'EK-ZCIGXlcIdEMCRiPtE', wa: 'A1ftCISXlcIdEMCRiPtE', contact: 'YyYcCMTOkMIdEMCRiPtE' };
+  var conv = function (k) { if (typeof window.gtag === 'function') window.gtag('event', 'conversion', { send_to: AW + '/' + L[k] }); };
+  window.aurumConv = conv;
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href], [data-copy]'); if (!a) return;
+    var h = a.getAttribute('href') || '', copy = a.getAttribute('data-copy');
+    if (/wa\.me\/|whatsapp\.com/i.test(h)) conv('wa');
+    else if (/^tel:|^#kakao|open\.kakao\.com|line\.me|wechat|ig\.me\/|instagram\.com\/direct/i.test(h) || copy) conv('contact');
+  }, true);
+})();
+
+(function () {
   var t = document.querySelector('.nav-toggle'), nav = document.getElementById('site-nav');
   if (t && nav) t.addEventListener('click', function () {
     var open = nav.classList.toggle('open');
@@ -19,6 +32,7 @@
       if (bad && ok) { el.focus(); ok = false; }
     });
     if (!ok) return;
+    if (window.aurumConv) window.aurumConv('book');
     var lines = ['AURUM booking request'];
     form.querySelectorAll('select, input, textarea').forEach(function (el) {
       if (!el.name) return;
