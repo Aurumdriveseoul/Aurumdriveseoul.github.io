@@ -27,15 +27,46 @@
     });
     lines.push('Page language: ' + document.documentElement.lang);
     var text = lines.join('\n');
-    var wa = form.dataset.wa, msg = form.querySelector('.form-msg');
-    if (wa) {
-      window.open('https://wa.me/' + wa + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
-      return;
+    var ch = (e.submitter && e.submitter.value) || 'wa';
+    var T = {}; try { T = JSON.parse(form.dataset.t || '{}'); } catch (x) {}
+    var msg = form.querySelector('.form-msg');
+    var open = function (url) { var w = window.open(url, '_blank', 'noopener'); if (!w) location.href = url; };
+    if (ch === 'wa') { open('https://wa.me/' + form.dataset.wa + '?text=' + encodeURIComponent(text)); return; }
+    if (ch === 'sms') { location.href = 'sms:' + form.dataset.sms + '?&body=' + encodeURIComponent(text); return; }
+    // the other apps cannot be opened with a pre-filled message: copy the booking, then open the chat
+    var info = ch === 'kt' ? T.kt_msg : ch === 'wc' ? T.wc_msg : T.pasted;
+    var show = function (copied) {
+      msg.innerHTML = '';
+      var p = document.createElement('p'); p.className = 'send-msg';
+      p.textContent = copied ? info : T.fail; msg.appendChild(p);
+      var ta = document.createElement('textarea'); ta.readOnly = true; ta.rows = 6; ta.value = text; ta.className = 'send-text';
+      msg.appendChild(ta);
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'btn btn-line'; b.textContent = T.copy;
+      b.addEventListener('click', function () {
+        var ok = function () { b.textContent = T.done; };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(ok, function () { ta.select(); });
+        else { ta.select(); try { document.execCommand('copy'); ok(); } catch (x) {} }
+      });
+      msg.appendChild(b);
+      msg.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    };
+    var copied = false;
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { show(true); }, function () { show(false); });
+        copied = true;
+      }
+    } catch (x) {}
+    if (!copied) {
+      var tmp = document.createElement('textarea'); tmp.value = text; tmp.style.position = 'fixed'; tmp.style.opacity = '0';
+      document.body.appendChild(tmp); tmp.select();
+      try { copied = document.execCommand('copy'); } catch (x) {}
+      document.body.removeChild(tmp); show(copied);
     }
-    var done = function () { msg.textContent = form.dataset.copied; window.open(form.dataset.ig, '_blank', 'noopener'); };
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(done, function () { msg.textContent = text; });
-    } else { msg.textContent = text; }
+    if (ch === 'ig') open(form.dataset.ig);
+    else if (ch === 'tt') open(form.dataset.tt);
+    else if (ch === 'wc') open(form.dataset.wc);
+    else if (ch === 'kt' && /Android|iPhone|iPad/i.test(navigator.userAgent)) location.href = 'kakaotalk://';
   });
 })();
 
