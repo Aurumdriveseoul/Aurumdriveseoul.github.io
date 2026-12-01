@@ -66,7 +66,7 @@
     if (ch === 'ig') open(form.dataset.ig);
     else if (ch === 'tt') open(form.dataset.tt);
     else if (ch === 'wc') open(form.dataset.wc);
-    else if (ch === 'kt' && /Android|iPhone|iPad/i.test(navigator.userAgent)) location.href = 'kakaotalk://';
+    else if (ch === 'kt') open(form.dataset.kt);
   });
 })();
 
