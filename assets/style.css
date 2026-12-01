@@ -489,3 +489,8 @@ thead th{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var
 .send-msg{font-weight:700;margin:14px 0 8px}
 .send-text{width:100%;font:inherit;font-size:.9rem;padding:10px;border-radius:10px;margin-bottom:8px}
 @media (max-width:640px){.send-grid{grid-template-columns:1fr 1fr}}
+.ib-line{background:#06C755;color:#fff;border-radius:32%}
+.ib-line .ic{width:90%;height:90%}
+.s-line{background:#06C755}
+.send-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:640px){.send-grid{grid-template-columns:1fr 1fr}.s-tt{grid-column:1/-1}}

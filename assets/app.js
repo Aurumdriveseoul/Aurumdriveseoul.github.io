@@ -34,7 +34,7 @@
     if (ch === 'wa') { open('https://wa.me/' + form.dataset.wa + '?text=' + encodeURIComponent(text)); return; }
     if (ch === 'sms') { location.href = 'sms:' + form.dataset.sms + '?&body=' + encodeURIComponent(text); return; }
     // the other apps cannot be opened with a pre-filled message: copy the booking, then open the chat
-    var info = ch === 'kt' ? T.kt_msg : ch === 'wc' ? T.wc_msg : T.pasted;
+    var info = ch === 'kt' ? T.kt_msg : ch === 'wc' ? T.wc_msg : ch === 'line' ? T.line_msg : T.pasted;
     var show = function (copied) {
       msg.innerHTML = '';
       var p = document.createElement('p'); p.className = 'send-msg';
@@ -67,6 +67,7 @@
     else if (ch === 'tt') open(form.dataset.tt);
     else if (ch === 'wc') open(form.dataset.wc);
     else if (ch === 'kt') open(form.dataset.kt);
+    else if (ch === 'line') open(form.dataset.line);
   });
 })();
 
