@@ -283,3 +283,19 @@
   var o = sel.querySelector('option[data-key="' + location.hash.slice(1) + '"]');
   if (o) sel.value = o.value;
 })();
+
+/* booking: the transfer plan price follows the chosen vehicle */
+(function () {
+  var b = document.getElementById('book-form');
+  if (!b) return;
+  var v = b.elements['Vehicle'], p = b.elements['Plan'];
+  if (!v || !p) return;
+  var sync = function () {
+    var o = v.options[v.selectedIndex], price = o && o.dataset.price;
+    var t = p.options[0], lab = price ? '$' + price : p.dataset.quote;
+    t.textContent = p.dataset.std + ' ' + lab;
+    t.value = 'Transfer ' + (price ? '$' + price : 'price on request');
+  };
+  v.addEventListener('change', sync);
+  setTimeout(sync, 0);
+})();
