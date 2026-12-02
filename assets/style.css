@@ -712,3 +712,4 @@ thead th{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var
 }
 
 .sr-stage{--nstep:calc(var(--step,72deg) * -1)}
+.sr-bags::before{content:"·"}
