@@ -713,3 +713,16 @@ thead th{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var
 
 .sr-stage{--nstep:calc(var(--step,72deg) * -1)}
 .sr-bags::before{content:"·"}
+/* premium van ($90) */
+.plans{grid-template-columns:repeat(3,minmax(0,1fr))}
+.plan-day{grid-column:auto}
+@media (max-width:1100px){.plans{grid-template-columns:1fr 1fr}.plan-day{grid-column:1/-1}}
+@media (max-width:760px){.plans{grid-template-columns:1fr}}
+.plan-van{border:1px solid rgba(201,162,90,.55)}
+.hp-van{border-color:#e8c478;animation-delay:.35s}
+.hp-van::after{animation-delay:.5s}
+.hp-van .hp-amt{animation-delay:0s,.35s}
+.hp-prices .hp-card{min-width:0;flex:1 1 0}
+.hp-prices .hp-amt{font-size:clamp(2.2rem,4.2vw,3.2rem)}
+@media (max-width:640px){.hp-prices{display:grid;grid-template-columns:1fr 1fr;gap:10px}.hp-day{grid-column:1/-1}.hp-areas{font-size:.72rem}}
+.plan-van .price{background:rgba(201,162,90,.12);border:1px solid rgba(201,162,90,.35)}
