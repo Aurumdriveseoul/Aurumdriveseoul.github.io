@@ -131,20 +131,22 @@
     var $ = function (n) { return f.elements[n]; };
     var usd = function (n) { return '$' + n.toLocaleString('en-US'); };
     var night = function (t) { if (!t) return false; var h = parseInt(t.split(':')[0], 10); return h >= 22 || h < 6; };
+    var CARS = JSON.parse(f.dataset.cars || '[]');
+    var pre0 = new URLSearchParams(location.search).get('vehicle');
+    if (pre0) $('car').value = pre0;
     var calc = function () {
-      var pre = $('plan').value === 'pre', round = f.querySelector('[name=trip]:checked').value === 'round';
+      var car = CARS.filter(function (c) { return c.key === $('car').value; })[0] || CARS[0];
+      var round = f.querySelector('[name=trip]:checked').value === 'round';
       box.ownerDocument.querySelector('.rtime').hidden = !round;
       var pax = +$('pax').value, bags = +$('bags').value, stops = +$('stops').value;
-      var veh = Math.max(Math.ceil(pax / 4), Math.ceil(bags / 8), 1);
-      var paid = Math.max(0, stops - (pre ? 1 : 0));
-      var rows = [[T.l_plan + ' · ' + (pre ? T.pre : T.std), pre ? P.PRE : P.STD]];
-      if (pre && stops > 0) rows.push([T.l_free, T.included]);
-      if (paid) rows.push([T.l_stops + ' × ' + paid, paid * P.STOP]);
+      var veh = Math.max(Math.ceil(pax / car.seats), car.bags ? Math.ceil(bags / car.bags) : 1, 1);
+      var quote = !car.price;
+      var rows = [[T.vehicle + ' · ' + car.name, quote ? T.quote : car.price]];
+      if (stops) rows.push([T.l_stops + ' × ' + stops, stops * P.STOP]);
       if (night($('time').value)) rows.push([T.l_night, P.NIGHT]);
       if (round) rows.push([T.l_rt, P.RT]);
       if (round && night($('rtime').value)) rows.push([T.l_rnight, P.NIGHT]);
       var per = rows.reduce(function (s, r) { return s + (typeof r[1] === 'number' ? r[1] : 0); }, 0);
-      var reg = per - (pre ? P.PRE : P.STD) + (pre ? P.PRE_REG : P.STD_REG);
       if (veh > 1) rows.push([T.l_veh, '× ' + veh]);
       lines.innerHTML = '';
       rows.forEach(function (r) {
@@ -153,12 +155,17 @@
         li.appendChild(a); li.appendChild(b); lines.appendChild(li);
       });
       var total = per * veh;
-      box.querySelector('.js-total').textContent = usd(total);
-      box.querySelector('.js-reg').textContent = usd(reg * veh);
-      box.querySelector('.js-save').textContent = usd((reg - per) * veh);
-      var vn = box.querySelector('.calc-veh'); vn.hidden = veh < 2; vn.textContent = T.veh_note.replace('{n}', veh);
-      var q = new URLSearchParams({ plan: $('plan').value, airport: $('airport').value, dir: $('dir').value,
-        pax: pax, bags: bags, stops: stops, rt: round ? 1 : 0, time: $('time').value, est: total, veh: veh });
+      box.querySelector('.js-total').textContent = quote ? T.quote : usd(total);
+      var save = box.querySelector('.calc-save');
+      save.style.display = (quote || !car.reg) ? 'none' : '';
+      if (car.reg) {
+        var reg = per - car.price + car.reg;
+        box.querySelector('.js-reg').textContent = usd(reg * veh);
+        box.querySelector('.js-save').textContent = usd((reg - per) * veh);
+      }
+      var vn = box.querySelector('.calc-veh'); vn.hidden = veh < 2; vn.textContent = T.veh_note.replace('{n}', veh).replace('{p}', car.seats).replace('{b}', car.bags || '—');
+      var q = new URLSearchParams({ plan: 'std', vehicle: car.key, airport: $('airport').value, dir: $('dir').value,
+        pax: pax, bags: bags, stops: stops, rt: round ? 1 : 0, time: $('time').value, est: quote ? 'quote' : total, veh: veh });
       box.querySelector('.js-book').href = f.dataset.book + '?' + q.toString();
     };
     f.addEventListener('input', calc); f.addEventListener('change', calc); calc();
@@ -177,7 +184,7 @@
     if (bags >= 0 && bags <= 8) b.elements['Suitcases'].value = bags;
     b.elements['Round trip'].checked = q.get('rt') === '1';
     b.elements['Additional stop'].checked = +q.get('stops') > 0;
-    b.elements['Notes'].value = 'Calculator estimate: $' + q.get('est') + ' | vehicles ' + q.get('veh') +
+    b.elements['Notes'].value = 'Calculator estimate: ' + (q.get('est') === 'quote' ? 'price on request' : '$' + q.get('est')) + ' | vehicles ' + q.get('veh') +
       ' | passengers ' + pax + ' | suitcases ' + bags + ' | stops ' + q.get('stops');
   }
 })();
