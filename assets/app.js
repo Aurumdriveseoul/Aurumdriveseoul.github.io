@@ -180,11 +180,13 @@
     pick('Direction', q.get('dir') === 'dep' ? 1 : 0);
     if (q.get('time')) b.elements['Time'].value = q.get('time');
     var pax = +q.get('pax'), bags = +q.get('bags');
-    if (pax >= 1 && pax <= 4) b.elements['Passengers'].value = pax;
-    if (bags >= 0 && bags <= 8) b.elements['Suitcases'].value = bags;
+    if (pax >= 1 && pax <= 30) b.elements['Passengers'].value = pax;
+    if (bags >= 0 && bags <= 30) b.elements['Suitcases'].value = bags;
+    if (q.get('date')) b.elements['Date'].value = q.get('date');
+    if (q.get('addr')) b.elements['Hotel/Address'].value = q.get('addr');
     b.elements['Round trip'].checked = q.get('rt') === '1';
     b.elements['Additional stop'].checked = +q.get('stops') > 0;
-    b.elements['Notes'].value = 'Calculator estimate: ' + (q.get('est') === 'quote' ? 'price on request' : '$' + q.get('est')) + ' | vehicles ' + q.get('veh') +
+    if (q.get('est')) b.elements['Notes'].value = 'Calculator estimate: ' + (q.get('est') === 'quote' ? 'price on request' : '$' + q.get('est')) + ' | vehicles ' + q.get('veh') +
       ' | passengers ' + pax + ' | suitcases ' + bags + ' | stops ' + q.get('stops');
   }
 })();
@@ -298,4 +300,18 @@
   };
   v.addEventListener('change', sync);
   setTimeout(sync, 0);
+})();
+
+/* home: quick booking widget with live price */
+(function () {
+  var w = document.querySelector('form.bw');
+  if (!w) return;
+  var price = w.querySelector('.bw-price'), N = +w.dataset.night;
+  var night = function (t) { if (!t) return false; var h = parseInt(t.split(':')[0], 10); return h >= 22 || h < 6; };
+  var upd = function () {
+    var o = w.elements.vehicle.options[w.elements.vehicle.selectedIndex], p = +o.dataset.price;
+    price.textContent = p ? '$' + (p + (night(w.elements.time.value) ? N : 0)) : w.dataset.quote;
+  };
+  w.addEventListener('change', upd); w.addEventListener('input', upd); upd();
+  var d = w.elements.date; try { d.min = new Date().toISOString().slice(0, 10); } catch (e) {}
 })();
