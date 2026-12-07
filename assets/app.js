@@ -18,8 +18,7 @@
     t.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
 
-  var form = document.getElementById('book-form');
-  if (!form) return;
+  document.querySelectorAll('#book-form, form.js-send').forEach(function (form) {
   var today = new Date().toISOString().slice(0, 10);
   var d = form.querySelector('[name=Date]'); if (d) d.min = today;
 
@@ -37,6 +36,7 @@
     form.querySelectorAll('select, input, textarea').forEach(function (el) {
       if (!el.name) return;
       if (el.type === 'checkbox') { if (el.checked) lines.push(el.name + ': yes'); return; }
+      if (el.type === 'radio') { if (el.checked) lines.push(el.name + ': ' + el.value); return; }
       if (el.value.trim()) lines.push(el.name + ': ' + el.value.trim());
     });
     lines.push('Page language: ' + document.documentElement.lang);
@@ -82,6 +82,7 @@
     else if (ch === 'wc') open(form.dataset.wc);
     else if (ch === 'kt') open(form.dataset.kt);
     else if (ch === 'line') open(form.dataset.line);
+  });
   });
 })();
 
@@ -306,12 +307,12 @@
 (function () {
   var w = document.querySelector('form.bw');
   if (!w) return;
-  var price = w.querySelector('.bw-price'), N = +w.dataset.night;
+  var price = w.querySelector('.bw-price'), N = +w.dataset.night, est = w.elements['Estimated price'];
   var night = function (t) { if (!t) return false; var h = parseInt(t.split(':')[0], 10); return h >= 22 || h < 6; };
   var upd = function () {
-    var o = w.elements.vehicle.options[w.elements.vehicle.selectedIndex], p = +o.dataset.price;
-    price.textContent = p ? '$' + (p + (night(w.elements.time.value) ? N : 0)) : w.dataset.quote;
+    var v = w.elements['Vehicle'], o = v.options[v.selectedIndex], p = +o.dataset.price;
+    var txt = p ? '$' + (p + (night(w.elements['Time'].value) ? N : 0)) : w.dataset.quote;
+    price.textContent = txt; est.value = p ? txt : 'price on request';
   };
   w.addEventListener('change', upd); w.addEventListener('input', upd); upd();
-  var d = w.elements.date; try { d.min = new Date().toISOString().slice(0, 10); } catch (e) {}
 })();

@@ -764,3 +764,15 @@ thead th{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var
   .hero-video .bw{order:3}
   .hero-video .hero-copy>.lead{order:4}
 }
+/* widget: send directly */
+.bw-grid label{font-size:.76rem}
+.bw-send-h{margin:4px 0 8px;font-weight:800;font-size:.92rem;color:#14161b}
+.bw-send{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.bw-send .send-btn{min-height:48px;font-size:.95rem}
+.bw .form-msg{color:#14161b}
+.bw .send-text{background:#f7f7f8;border:1px solid #e5e7eb;color:#14161b}
+.bw .btn-line{color:#14161b;border-color:#d1d5db}
+.bw-note a{color:#a37b2c;font-weight:700}
+.bw [aria-invalid="true"]{border-color:#ef4444;box-shadow:0 0 0 3px rgba(239,68,68,.15)}
+.bw-est{margin:14px 0 12px}
+#quick-book{scroll-margin-top:84px}
