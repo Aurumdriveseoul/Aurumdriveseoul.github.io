@@ -492,8 +492,8 @@ thead th{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var
 .ib-line{background:#06C755;color:#fff;border-radius:32%}
 .ib-line .ic{width:90%;height:90%}
 .s-line{background:#06C755}
-.send-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
-@media (max-width:640px){.send-grid{grid-template-columns:1fr 1fr}.s-tt{grid-column:1/-1}}
+.send-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:640px){.send-grid{grid-template-columns:1fr 1fr}}
 .lang-tw{--f-body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;--f-head:"Noto Serif TC","Songti TC",serif}
 /* ---------- language picker ---------- */
 .brand{margin-inline-end:auto}
