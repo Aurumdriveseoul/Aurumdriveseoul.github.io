@@ -1,8 +1,22 @@
 (function () {
   // Google Ads conversion tracking (booking request, WhatsApp, phone & other messengers)
   var AW = 'AW-18511694016', L = { book: 'EK-ZCIGXlcIdEMCRiPtE', wa: 'A1ftCISXlcIdEMCRiPtE', contact: 'YyYcCMTOkMIdEMCRiPtE' };
-  var conv = function (k) { if (typeof window.gtag === 'function') window.gtag('event', 'conversion', { send_to: AW + '/' + L[k] }); };
+  var conv = function (k, extra) {
+    if (typeof window.gtag !== 'function') return;
+    var p = { send_to: AW + '/' + L[k] };
+    if (extra) for (var x in extra) p[x] = extra[x];
+    window.gtag('event', 'conversion', p);
+  };
   window.aurumConv = conv;
+  // keep the Google Ads click id (gclid) for 90 days so a booking can later be matched to its ad click
+  try {
+    var q = new URLSearchParams(location.search), g = q.get('gclid') || q.get('gbraid') || q.get('wbraid');
+    if (g) localStorage.setItem('aurum_gclid', JSON.stringify({ v: g, t: Date.now() }));
+  } catch (e) {}
+  window.aurumGclid = function () {
+    try { var o = JSON.parse(localStorage.getItem('aurum_gclid') || 'null'); if (o && Date.now() - o.t < 7776e6) return o.v; } catch (e) {}
+    return '';
+  };
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href], [data-copy]'); if (!a) return;
     var h = a.getAttribute('href') || '', copy = a.getAttribute('data-copy');
@@ -18,6 +32,7 @@
     t.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
 
+  var BOOKING_INBOX = 'wlsdudwn4412@gmail.com';
   document.querySelectorAll('#book-form, form.js-send').forEach(function (form) {
   var today = new Date().toISOString().slice(0, 10);
   var d = form.querySelector('[name=Date]'); if (d) d.min = today;
@@ -31,20 +46,42 @@
       if (bad && ok) { el.focus(); ok = false; }
     });
     if (!ok) return;
-    if (window.aurumConv) window.aurumConv('book');
-    var lines = ['AURUM booking request'];
+    var lines = ['AURUM booking request'], data = {};
     form.querySelectorAll('select, input, textarea').forEach(function (el) {
       if (!el.name) return;
-      if (el.type === 'checkbox') { if (el.checked) lines.push(el.name + ': yes'); return; }
-      if (el.type === 'radio') { if (el.checked) lines.push(el.name + ': ' + el.value); return; }
-      if (el.value.trim()) lines.push(el.name + ': ' + el.value.trim());
+      if (el.type === 'checkbox') { if (el.checked) { lines.push(el.name + ': yes'); data[el.name] = 'yes'; } return; }
+      if (el.type === 'radio') { if (el.checked) { lines.push(el.name + ': ' + el.value); data[el.name] = el.value; } return; }
+      if (el.value.trim()) { lines.push(el.name + ': ' + el.value.trim()); data[el.name] = el.value.trim(); }
     });
     lines.push('Page language: ' + document.documentElement.lang);
     var text = lines.join('\n');
     var ch = (e.submitter && e.submitter.value) || 'wa';
+    // Send the booking to the AURUM inbox. The Google Ads booking conversion is counted
+    // only after the inbox confirms it received the booking, never on a click alone.
+    var bid = 'AD' + Date.now().toString(36).toUpperCase() + Math.random().toString(36).slice(2, 5).toUpperCase();
+    var CH = { wa: 'WhatsApp', sms: 'SMS', kt: 'KakaoTalk', line: 'LINE', ig: 'Instagram', wc: 'WeChat', tt: 'TikTok' };
+    data['Booking ID'] = bid;
+    text += '\nBooking ID: ' + bid;
+    data['Chosen messenger'] = CH[ch] || ch;
+    data['Page'] = location.pathname;
+    data['Page language'] = document.documentElement.lang;
+    var gclid = window.aurumGclid ? window.aurumGclid() : '';
+    if (gclid) data['Google click ID (gclid)'] = gclid;
+    data._subject = 'AURUM booking ' + bid + ' · ' + (data.Date || '') + ' ' + (data.Time || '') + ' · ' + (data.Name || '');
+    data._template = 'table';
+    data._captcha = 'false';
+    try {
+      fetch('https://formsubmit.co/ajax/' + BOOKING_INBOX, {
+        method: 'POST', keepalive: true,
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(data)
+      }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+        if (j && String(j.success) === 'true' && window.aurumConv) window.aurumConv('book', { transaction_id: bid });
+      }).catch(function () {});
+    } catch (x) {}
     var T = {}; try { T = JSON.parse(form.dataset.t || '{}'); } catch (x) {}
     var msg = form.querySelector('.form-msg');
-    var open = function (url) { var w = window.open(url, '_blank', 'noopener'); if (!w) location.href = url; };
+    var open = function (url) { var w = window.open(url, '_blank'); if (w) { try { w.opener = null; } catch (x) {} } else location.href = url; };
     if (ch === 'wa') { open('https://wa.me/' + form.dataset.wa + '?text=' + encodeURIComponent(text)); return; }
     if (ch === 'sms') { location.href = 'sms:' + form.dataset.sms + '?&body=' + encodeURIComponent(text); return; }
     // the other apps cannot be opened with a pre-filled message: copy the booking, then open the chat
