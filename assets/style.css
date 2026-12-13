@@ -458,7 +458,7 @@ thead th{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var
 @keyframes hpPop{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
 @keyframes hpGlow{0%,100%{box-shadow:0 0 0 rgba(255,200,60,0)}50%{box-shadow:0 0 26px rgba(255,200,60,.55)}}
 @keyframes hpSweep{0%,55%{left:-60%}100%{left:130%}}
-@media (max-width:640px){.hp-card{min-width:0;flex:1 1 0;padding:12px 14px 10px}.hp-amt{font-size:2.5rem}}
+@media (max-width:640px){.hp-card{min-width:0;flex:1 1 0;padding:12px 14px 10px}.hp-amt{font-size:1.55rem}}
 @media (prefers-reduced-motion:reduce){.hp-card,.hp-card::after,.hp-amt{animation:none}}
 /* day trip plan */
 .plans{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -723,7 +723,7 @@ thead th{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var
 .hp-van::after{animation-delay:.5s}
 .hp-van .hp-amt{animation-delay:0s,.35s}
 .hp-prices .hp-card{min-width:0;flex:1 1 0}
-.hp-prices .hp-amt{font-size:clamp(2.2rem,4.2vw,3.2rem)}
+.hp-prices .hp-amt{font-size:clamp(1.5rem,2.5vw,2.15rem);white-space:nowrap}
 @media (max-width:640px){.hp-prices{display:grid;grid-template-columns:1fr 1fr;gap:10px}.hp-day{grid-column:1/-1}.hp-areas{font-size:.72rem}}
 .plan-van .price{background:rgba(201,162,90,.12);border:1px solid rgba(201,162,90,.35)}
 
@@ -776,3 +776,10 @@ thead th{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var
 .bw [aria-invalid="true"]{border-color:#ef4444;box-shadow:0 0 0 3px rgba(239,68,68,.15)}
 .bw-est{margin:14px 0 12px}
 #quick-book{scroll-margin-top:84px}
+
+/* floating Instagram button, physical right edge, every page */
+.ig-float{position:fixed;z-index:70;right:calc(18px + env(safe-area-inset-right,0px));left:auto;bottom:calc(24px + env(safe-area-inset-bottom,0px));display:block;filter:drop-shadow(0 6px 14px rgba(0,0,0,.55))}
+.ig-float .ib{--sz:54px;animation:wiggle 2.6s ease-in-out infinite,ig-flow 4s ease-in-out infinite}
+.ig-float .ib .ic{width:58%;height:58%}
+.ig-float:hover .ib{animation-duration:1.2s,4s}
+@media (max-width:900px){.ig-float{right:calc(12px + env(safe-area-inset-right,0px));bottom:calc(84px + env(safe-area-inset-bottom,0px))}.ig-float .ib{--sz:50px}}
