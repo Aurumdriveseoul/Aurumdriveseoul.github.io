@@ -167,8 +167,8 @@
     var P = JSON.parse(f.dataset.prices), T = JSON.parse(f.dataset.i18n);
     var box = document.querySelector('.calc-result'), lines = box.querySelector('.calc-lines');
     var $ = function (n) { return f.elements[n]; };
-    var usd = function (n) { return '$' + n.toLocaleString('en-US'); };
-    var night = function (t) { if (!t) return false; var h = parseInt(t.split(':')[0], 10); return h >= 22 || h < 6; };
+    var usd = function (n) { return 'USD' + n.toLocaleString('en-US'); };
+    var night = function (t) { if (!t) return false; var h = parseInt(t.split(':')[0], 10); return h < 6; };
     var CARS = JSON.parse(f.dataset.cars || '[]');
     var pre0 = new URLSearchParams(location.search).get('vehicle');
     if (pre0) $('car').value = pre0;
@@ -224,7 +224,7 @@
     if (q.get('addr')) b.elements['Hotel/Address'].value = q.get('addr');
     b.elements['Round trip'].checked = q.get('rt') === '1';
     b.elements['Additional stop'].checked = +q.get('stops') > 0;
-    if (q.get('est')) b.elements['Notes'].value = 'Calculator estimate: ' + (q.get('est') === 'quote' ? 'price on request' : '$' + q.get('est')) + ' | vehicles ' + q.get('veh') +
+    if (q.get('est')) b.elements['Notes'].value = 'Calculator estimate: ' + (q.get('est') === 'quote' ? 'price on request' : 'USD' + q.get('est')) + ' | vehicles ' + q.get('veh') +
       ' | passengers ' + pax + ' | suitcases ' + bags + ' | stops ' + q.get('stops');
   }
 })();
@@ -332,9 +332,9 @@
   if (!v || !p) return;
   var sync = function () {
     var o = v.options[v.selectedIndex], price = o && o.dataset.price;
-    var t = p.options[0], lab = price ? '$' + price : p.dataset.quote;
+    var t = p.options[0], lab = price ? 'USD' + price : p.dataset.quote;
     t.textContent = p.dataset.std + ' ' + lab;
-    t.value = 'Transfer ' + (price ? '$' + price : 'price on request');
+    t.value = 'Transfer ' + (price ? 'USD' + price : 'price on request');
   };
   v.addEventListener('change', sync);
   setTimeout(sync, 0);
@@ -345,10 +345,10 @@
   var w = document.querySelector('form.bw');
   if (!w) return;
   var price = w.querySelector('.bw-price'), N = +w.dataset.night, est = w.elements['Estimated price'];
-  var night = function (t) { if (!t) return false; var h = parseInt(t.split(':')[0], 10); return h >= 22 || h < 6; };
+  var night = function (t) { if (!t) return false; var h = parseInt(t.split(':')[0], 10); return h < 6; };
   var upd = function () {
     var v = w.elements['Vehicle'], o = v.options[v.selectedIndex], p = +o.dataset.price;
-    var txt = p ? '$' + (p + (night(w.elements['Time'].value) ? N : 0)) : w.dataset.quote;
+    var txt = p ? 'USD' + (p + (night(w.elements['Time'].value) ? N : 0)) : w.dataset.quote;
     price.textContent = txt; est.value = p ? txt : 'price on request';
   };
   w.addEventListener('change', upd); w.addEventListener('input', upd); upd();
