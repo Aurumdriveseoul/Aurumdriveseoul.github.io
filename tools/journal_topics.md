@@ -6,7 +6,7 @@
 - Family trip with kids: space, luggage, child seats on request
 - Group of 7: Staria / Carnival Hi-Limousine
 - VIP: Toyota Alphard lounge seats
-- Big group up to 10: Hyundai Solati Limousine
+- Big group up to 10: Hyundai Solati
 - Golf trip: bags and clubs
 - Business trip: Genesis / S-Class
 - Departure day: hotel to Incheon, when to leave
