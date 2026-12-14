@@ -1,0 +1,23 @@
+# AURUM Journal – topic ideas (daily run picks one not yet used; check slugs in journal_posts.json)
+- Gimpo Airport pickup: domestic + international terminals
+- Late-night arrival: what happens when you land after midnight
+- How meet & greet works (name sign, arrivals hall, exit numbers)
+- Flight delayed? How flight tracking works
+- Family trip with kids: space, luggage, child seats on request
+- Group of 7: Staria / Carnival Hi-Limousine
+- VIP: Toyota Alphard lounge seats
+- Big group up to 10: Hyundai Solati Limousine
+- Golf trip: bags and clubs
+- Business trip: Genesis / S-Class
+- Departure day: hotel to Incheon, when to leave
+- Round trip: arrival + departure in one booking
+- Day trip around Seoul by the hour
+- First-time in Seoul: Myeongdong / Gangnam / Hongdae / Seongsu / Itaewon area guides from the car window
+- Photo time: the Cybertruck arrival photo
+- Why fixed price per vehicle beats per-person shuttles
+- How to book on WhatsApp / KakaoTalk / LINE in one minute
+- Winter in Seoul: snow, cold arrivals, warm car waiting
+- Lunar New Year / holiday travel tips
+- Cherry blossom season rides (spring)
+- K-pop / concert venue drop-offs
+- Shopping trips with lots of bags
