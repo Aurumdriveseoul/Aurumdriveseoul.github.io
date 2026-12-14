@@ -863,3 +863,11 @@ thead th{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var
 .zt th.zh small{display:block;font-weight:400;font-size:.78rem;color:var(--muted);margin-top:2px}
 .zt td small{color:var(--muted);font-size:.78rem}
 @media (max-width:640px){.zt th,.zt td{padding:10px 5px;font-size:.8rem}.zt td small,.zt th.zh small{font-size:.66rem}.zt tbody th{min-width:64px}}
+
+/* booking widget: notes box + keep iOS date/time inputs inside the grid */
+.bw textarea{width:100%;min-width:0;font:inherit;font-size:.95rem;color:#14161b;background:#fff;border:1.5px solid #e5e7eb;border-radius:10px;padding:10px 12px;color-scheme:light;resize:vertical;box-sizing:border-box}
+.bw textarea:focus{outline:none;border-color:#c9a25a;box-shadow:0 0 0 3px rgba(201,162,90,.2)}
+.bw textarea::placeholder{color:#9ca3af}
+.bw input,.bw select{box-sizing:border-box;max-width:100%}
+input[type=date],input[type=time]{-webkit-appearance:none;appearance:none;display:block;min-width:0;max-width:100%;width:100%;min-height:44px;box-sizing:border-box}
+input[type=date]::-webkit-date-and-time-value,input[type=time]::-webkit-date-and-time-value{text-align:left}
