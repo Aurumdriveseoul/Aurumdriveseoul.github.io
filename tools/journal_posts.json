@@ -1,5 +1,80 @@
 [
  {
+  "slug": "seoul-to-gangwon-day-trip",
+  "date": "2026-12-14",
+  "instagram": "https://www.instagram.com/aurumdrive.seoul/",
+  "en": {
+   "title": "Seoul to Gangwon in one day",
+   "excerpt": "Snowy mountain roads, the Goblin breakwater and the BTS bus stop: a winter day trip to the East Sea by Cybertruck.",
+   "slides": [
+    {
+     "img": "gangwon-cybertruck-snow",
+     "kicker": "AURUM JOURNAL",
+     "head": "Seoul → Gangwon\nin one day",
+     "text": ""
+    },
+    {
+     "img": "gangwon-snow-road",
+     "kicker": "01  SNOW ROADS",
+     "head": "Through the winter mountains",
+     "text": "Snow-covered forests and quiet mountain roads on the way to the East Sea."
+    },
+    {
+     "img": "gangwon-jumunjin-breakwater",
+     "kicker": "02  EAST SEA",
+     "head": "Goblin filming location",
+     "text": "The famous breakwater at Jumunjin, then the BTS \"You Never Walk Alone\" bus stop in Gangneung."
+    },
+    {
+     "cta": true,
+     "kicker": "03  DAY TRIP",
+     "head": "Book the car\nby the hour",
+     "text": "Your driver waits at every stop. Ask us on WhatsApp, KakaoTalk or LINE to plan your route."
+    }
+   ],
+   "body": [
+    "Seoul is only the start. With an AURUM Day Trip, the car and driver are yours by the hour, so you can leave the city in the morning and be on the East Sea coast for lunch.",
+    "In winter the drive itself is part of the trip: snow-covered forests and mountain roads in Gangwon. On the coast, stop at the breakwater at Jumunjin known from the drama Goblin, and at the BTS \"You Never Walk Alone\" bus stop in Gangneung.",
+    "Your driver waits at every stop and takes you back to your hotel in Seoul at the end of the day. Message us with the places you want to see, and we help you plan the route."
+   ]
+  },
+  "ko": {
+   "title": "서울에서 강원도까지, 하루 만에",
+   "excerpt": "눈 덮인 산길, 도깨비 촬영지 방파제, BTS 버스정류장까지. 사이버트럭으로 다녀온 겨울 동해 데이트립.",
+   "slides": [
+    {
+     "img": "gangwon-cybertruck-snow",
+     "kicker": "AURUM JOURNAL",
+     "head": "서울 → 강원도,\n하루 만에",
+     "text": ""
+    },
+    {
+     "img": "gangwon-snow-road",
+     "kicker": "01  눈길 드라이브",
+     "head": "겨울 산을 넘어서",
+     "text": "눈 덮인 숲과 조용한 산길을 지나 동해로 갑니다."
+    },
+    {
+     "img": "gangwon-jumunjin-breakwater",
+     "kicker": "02  동해 바다",
+     "head": "도깨비 촬영지",
+     "text": "주문진의 그 방파제, 그리고 강릉의 BTS 'You Never Walk Alone' 버스정류장까지."
+    },
+    {
+     "cta": true,
+     "kicker": "03  데이트립",
+     "head": "차량을 시간 단위로\n예약하세요",
+     "text": "들르는 곳마다 기사가 기다려요. 원하는 코스는 WhatsApp·카카오톡·LINE으로 물어보세요."
+    }
+   ],
+   "body": [
+    "서울만 보고 가기엔 아쉽죠. AURUM 데이트립은 차량과 기사를 시간 단위로 예약하는 서비스라, 아침에 서울을 출발해 점심은 동해 바닷가에서 먹을 수 있어요.",
+    "겨울에는 가는 길 자체가 여행이에요. 눈 덮인 강원도의 숲과 산길을 지나고, 바닷가에 도착하면 드라마 '도깨비'로 유명한 주문진 방파제와 강릉의 BTS 'You Never Walk Alone' 버스정류장에 들를 수 있어요.",
+    "들르는 곳마다 기사가 기다리고, 하루가 끝나면 서울 호텔까지 다시 모셔다 드려요. 가고 싶은 곳을 메시지로 보내주시면 코스 짜는 것도 도와드릴게요."
+   ]
+  }
+ },
+ {
   "slug": "cybertruck-airport-pickup-seoul",
   "date": "2026-12-14",
   "instagram": "https://www.instagram.com/aurumdrive.seoul/",
@@ -7,10 +82,30 @@
    "title": "Land at Incheon, your Cybertruck is waiting",
    "excerpt": "How an AURUM pickup works, from the arrivals hall to your hotel door in Seoul.",
    "slides": [
-    {"img": "cybertruck-bridge", "kicker": "AURUM JOURNAL", "head": "Land at Incheon.\nYour Cybertruck is waiting.", "text": ""},
-    {"img": "cybertruck-palms", "kicker": "01  FLIGHT TRACKING", "head": "We follow your flight", "text": "Delayed? Your driver adjusts to the real landing time. The first 60 minutes of waiting are free."},
-    {"img": "cybertruck-night", "kicker": "02  DOOR TO DOOR", "head": "Straight to your hotel door", "text": "Gangnam, Myeongdong, Seongsu, Itaewon or Hongdae. One fixed price per vehicle."},
-    {"cta": true, "kicker": "03  BOOK IN A MINUTE", "head": "Send your flight,\nwe do the rest", "text": "WhatsApp, KakaoTalk or LINE. An English-speaking driver meets you with a name sign."}
+    {
+     "img": "cybertruck-bridge",
+     "kicker": "AURUM JOURNAL",
+     "head": "Land at Incheon.\nYour Cybertruck is waiting.",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-palms",
+     "kicker": "01  FLIGHT TRACKING",
+     "head": "We follow your flight",
+     "text": "Delayed? Your driver adjusts to the real landing time. The first 60 minutes of waiting are free."
+    },
+    {
+     "img": "cybertruck-night",
+     "kicker": "02  DOOR TO DOOR",
+     "head": "Straight to your hotel door",
+     "text": "Gangnam, Myeongdong, Seongsu, Itaewon or Hongdae. One fixed price per vehicle."
+    },
+    {
+     "cta": true,
+     "kicker": "03  BOOK IN A MINUTE",
+     "head": "Send your flight,\nwe do the rest",
+     "text": "WhatsApp, KakaoTalk or LINE. An English-speaking driver meets you with a name sign."
+    }
    ],
    "body": [
     "After a long flight, the last thing you want is a taxi queue or a train with three suitcases. With AURUM, a private Tesla Cybertruck is already waiting when you walk out of arrivals at Incheon or Gimpo.",
@@ -22,10 +117,30 @@
    "title": "인천공항에 내리면, 사이버트럭이 기다립니다",
    "excerpt": "입국장에서 서울 호텔 문 앞까지, AURUM 공항 픽업은 이렇게 진행돼요.",
    "slides": [
-    {"img": "cybertruck-bridge", "kicker": "AURUM JOURNAL", "head": "인천공항에 내리면,\n사이버트럭이 기다립니다", "text": ""},
-    {"img": "cybertruck-palms", "kicker": "01  항공편 추적", "head": "비행기가 늦어도 괜찮아요", "text": "기사가 항공편을 실시간으로 추적해 실제 도착 시간에 맞춰 나갑니다. 첫 60분 대기는 무료예요."},
-    {"img": "cybertruck-night", "kicker": "02  도어 투 도어", "head": "호텔 문 앞까지 한 번에", "text": "강남·명동·성수·이태원·홍대까지. 인원이 아니라 차량 1대 기준 고정 요금이에요."},
-    {"cta": true, "kicker": "03  1분 예약", "head": "항공편만 보내주세요.\n나머지는 저희가.", "text": "WhatsApp·카카오톡·LINE으로 예약. 영어 가능 기사가 이름 피켓을 들고 맞이합니다."}
+    {
+     "img": "cybertruck-bridge",
+     "kicker": "AURUM JOURNAL",
+     "head": "인천공항에 내리면,\n사이버트럭이 기다립니다",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-palms",
+     "kicker": "01  항공편 추적",
+     "head": "비행기가 늦어도 괜찮아요",
+     "text": "기사가 항공편을 실시간으로 추적해 실제 도착 시간에 맞춰 나갑니다. 첫 60분 대기는 무료예요."
+    },
+    {
+     "img": "cybertruck-night",
+     "kicker": "02  도어 투 도어",
+     "head": "호텔 문 앞까지 한 번에",
+     "text": "강남·명동·성수·이태원·홍대까지. 인원이 아니라 차량 1대 기준 고정 요금이에요."
+    },
+    {
+     "cta": true,
+     "kicker": "03  1분 예약",
+     "head": "항공편만 보내주세요.\n나머지는 저희가.",
+     "text": "WhatsApp·카카오톡·LINE으로 예약. 영어 가능 기사가 이름 피켓을 들고 맞이합니다."
+    }
    ],
    "body": [
     "긴 비행 끝에 택시 줄을 서거나 캐리어 세 개를 끌고 공항철도를 타는 건 누구에게나 힘든 일이에요. AURUM을 이용하면 인천·김포 입국장을 나오는 순간 프라이빗 테슬라 사이버트럭이 이미 기다리고 있습니다.",
@@ -42,10 +157,30 @@
    "title": "Inside the AURUM Cybertruck",
    "excerpt": "Ambient lighting, a full glass roof and a rear screen: a look at the cabin you ride in.",
    "slides": [
-    {"img": "cybertruck-ambient", "kicker": "AURUM JOURNAL", "head": "Inside the\nAURUM Cybertruck", "text": ""},
-    {"img": "cybertruck-roof", "kicker": "01  GLASS ROOF", "head": "Seoul above your head", "text": "A full glass roof turns the drive from the airport into your first city tour."},
-    {"img": "cybertruck-ambient", "kicker": "02  AMBIENT LIGHT", "head": "Quiet, calm, yours", "text": "Soft ambient lighting, cold water ready, and a silent electric ride after a long flight."},
-    {"cta": true, "kicker": "03  RESERVE", "head": "Your first ride\nin Korea", "text": "Up to 4 passengers and 8 suitcases. Book on WhatsApp, KakaoTalk or LINE."}
+    {
+     "img": "cybertruck-ambient",
+     "kicker": "AURUM JOURNAL",
+     "head": "Inside the\nAURUM Cybertruck",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-roof",
+     "kicker": "01  GLASS ROOF",
+     "head": "Seoul above your head",
+     "text": "A full glass roof turns the drive from the airport into your first city tour."
+    },
+    {
+     "img": "cybertruck-ambient",
+     "kicker": "02  AMBIENT LIGHT",
+     "head": "Quiet, calm, yours",
+     "text": "Soft ambient lighting, cold water ready, and a silent electric ride after a long flight."
+    },
+    {
+     "cta": true,
+     "kicker": "03  RESERVE",
+     "head": "Your first ride\nin Korea",
+     "text": "Up to 4 passengers and 8 suitcases. Book on WhatsApp, KakaoTalk or LINE."
+    }
    ],
    "body": [
     "People often ask what it is like inside a Cybertruck. The short answer: quieter and more spacious than you expect.",
@@ -57,10 +192,30 @@
    "title": "AURUM 사이버트럭, 실내는 이렇게 생겼어요",
    "excerpt": "앰비언트 조명, 통유리 천장, 뒷좌석 스크린까지. 직접 타게 될 실내를 보여드려요.",
    "slides": [
-    {"img": "cybertruck-ambient", "kicker": "AURUM JOURNAL", "head": "AURUM 사이버트럭,\n실내는 이렇게", "text": ""},
-    {"img": "cybertruck-roof", "kicker": "01  통유리 천장", "head": "머리 위로 펼쳐지는 서울", "text": "천장 전체가 유리라 공항에서 오는 길이 그대로 첫 서울 투어가 돼요."},
-    {"img": "cybertruck-ambient", "kicker": "02  앰비언트 조명", "head": "조용하고 편안하게", "text": "은은한 실내 조명과 생수 준비. 긴 비행 뒤에 조용한 전기차로 편하게 쉬세요."},
-    {"cta": true, "kicker": "03  예약", "head": "한국에서의 첫 이동,\nAURUM과 함께", "text": "최대 4명, 캐리어 8개까지. WhatsApp·카카오톡·LINE으로 예약하세요."}
+    {
+     "img": "cybertruck-ambient",
+     "kicker": "AURUM JOURNAL",
+     "head": "AURUM 사이버트럭,\n실내는 이렇게",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-roof",
+     "kicker": "01  통유리 천장",
+     "head": "머리 위로 펼쳐지는 서울",
+     "text": "천장 전체가 유리라 공항에서 오는 길이 그대로 첫 서울 투어가 돼요."
+    },
+    {
+     "img": "cybertruck-ambient",
+     "kicker": "02  앰비언트 조명",
+     "head": "조용하고 편안하게",
+     "text": "은은한 실내 조명과 생수 준비. 긴 비행 뒤에 조용한 전기차로 편하게 쉬세요."
+    },
+    {
+     "cta": true,
+     "kicker": "03  예약",
+     "head": "한국에서의 첫 이동,\nAURUM과 함께",
+     "text": "최대 4명, 캐리어 8개까지. WhatsApp·카카오톡·LINE으로 예약하세요."
+    }
    ],
    "body": [
     "사이버트럭 안은 어떻게 생겼냐는 질문을 많이 받아요. 한마디로 하면, 생각보다 훨씬 조용하고 넓습니다.",
@@ -77,10 +232,30 @@
    "title": "8 suitcases, one Cybertruck",
    "excerpt": "Travelling as a family with a lot of luggage? Here is how much the Cybertruck takes.",
    "slides": [
-    {"img": "cybertruck-hotel", "kicker": "AURUM JOURNAL", "head": "8 suitcases,\none Cybertruck", "text": ""},
-    {"img": "cybertruck-hotel", "kicker": "01  THE VAULT", "head": "A covered, lockable bed", "text": "Your luggage rides in the covered rear bed, out of sight and out of the rain."},
-    {"img": "cybertruck-palms", "kicker": "02  FAMILY SIZE", "head": "4 people + 8 bags", "text": "Room for the whole family and the shopping you bring home. Your driver loads it all."},
-    {"cta": true, "kicker": "03  NEED MORE ROOM?", "head": "Bigger group?\nTake a van too.", "text": "Alphard, Carnival, Staria and Solati vans for up to 10 people. Ask us on WhatsApp."}
+    {
+     "img": "cybertruck-hotel",
+     "kicker": "AURUM JOURNAL",
+     "head": "8 suitcases,\none Cybertruck",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-hotel",
+     "kicker": "01  THE VAULT",
+     "head": "A covered, lockable bed",
+     "text": "Your luggage rides in the covered rear bed, out of sight and out of the rain."
+    },
+    {
+     "img": "cybertruck-palms",
+     "kicker": "02  FAMILY SIZE",
+     "head": "4 people + 8 bags",
+     "text": "Room for the whole family and the shopping you bring home. Your driver loads it all."
+    },
+    {
+     "cta": true,
+     "kicker": "03  NEED MORE ROOM?",
+     "head": "Bigger group?\nTake a van too.",
+     "text": "Alphard, Carnival, Staria and Solati vans for up to 10 people. Ask us on WhatsApp."
+    }
    ],
    "body": [
     "One of the most common questions before booking: will all our luggage fit? In the Cybertruck, the answer is almost always yes.",
@@ -92,10 +267,30 @@
    "title": "캐리어 8개, 사이버트럭 한 대로 충분해요",
    "excerpt": "짐 많은 가족 여행도 걱정 없어요. 사이버트럭에 짐이 얼마나 들어가는지 보여드려요.",
    "slides": [
-    {"img": "cybertruck-hotel", "kicker": "AURUM JOURNAL", "head": "캐리어 8개,\n사이버트럭 한 대로", "text": ""},
-    {"img": "cybertruck-hotel", "kicker": "01  짐칸", "head": "잠기는 덮개가 있는 적재함", "text": "짐은 뒤쪽 적재함에 실어요. 덮개가 있어서 비가 와도 안전하고 밖에서 안 보여요."},
-    {"img": "cybertruck-palms", "kicker": "02  가족 여행", "head": "4명 + 캐리어 8개", "text": "가족 모두와 쇼핑한 짐까지 넉넉하게. 짐은 기사가 직접 실어 드립니다."},
-    {"cta": true, "kicker": "03  인원이 더 많다면", "head": "단체라면\n밴도 함께", "text": "알파드·카니발·스타리아·쏠라티로 최대 10명까지. WhatsApp으로 문의하세요."}
+    {
+     "img": "cybertruck-hotel",
+     "kicker": "AURUM JOURNAL",
+     "head": "캐리어 8개,\n사이버트럭 한 대로",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-hotel",
+     "kicker": "01  짐칸",
+     "head": "잠기는 덮개가 있는 적재함",
+     "text": "짐은 뒤쪽 적재함에 실어요. 덮개가 있어서 비가 와도 안전하고 밖에서 안 보여요."
+    },
+    {
+     "img": "cybertruck-palms",
+     "kicker": "02  가족 여행",
+     "head": "4명 + 캐리어 8개",
+     "text": "가족 모두와 쇼핑한 짐까지 넉넉하게. 짐은 기사가 직접 실어 드립니다."
+    },
+    {
+     "cta": true,
+     "kicker": "03  인원이 더 많다면",
+     "head": "단체라면\n밴도 함께",
+     "text": "알파드·카니발·스타리아·쏠라티로 최대 10명까지. WhatsApp으로 문의하세요."
+    }
    ],
    "body": [
     "예약 전에 가장 많이 받는 질문 중 하나가 \"짐이 다 들어갈까요?\"예요. 사이버트럭이라면 대부분 걱정 없습니다.",
