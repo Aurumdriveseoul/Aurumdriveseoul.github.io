@@ -224,8 +224,8 @@
     if (bags >= 0 && bags <= 30) b.elements['Suitcases'].value = bags;
     if (q.get('date')) b.elements['Date'].value = q.get('date');
     if (q.get('addr')) b.elements['Hotel/Address'].value = q.get('addr');
-    b.elements['Round trip'].checked = q.get('rt') === '1';
-    b.elements['Additional stop'].checked = +q.get('stops') > 0;
+    if (b.elements['Round trip']) b.elements['Round trip'].checked = q.get('rt') === '1';
+    if (b.elements['Additional stop']) b.elements['Additional stop'].checked = +q.get('stops') > 0;
     if (q.get('est')) b.elements['Notes'].value = 'Calculator estimate: ' + (q.get('est') === 'quote' ? 'price on request' : 'USD' + q.get('est')) + ' | vehicles ' + q.get('veh') +
       ' | passengers ' + pax + ' | suitcases ' + bags + ' | stops ' + q.get('stops');
   }
