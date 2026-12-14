@@ -169,7 +169,7 @@
     var $ = function (n) { return f.elements[n]; };
     var usd = function (n) { return 'USD' + n.toLocaleString('en-US'); };
     var night = function (t) { if (!t) return false; var h = parseInt(t.split(':')[0], 10); return h < 6; };
-    var CARS = JSON.parse(f.dataset.cars || '[]');
+    var CARS = JSON.parse(f.dataset.cars || '[]'), ZONES = JSON.parse(f.dataset.zones || '{}');
     var pre0 = new URLSearchParams(location.search).get('vehicle');
     if (pre0) $('car').value = pre0;
     var calc = function () {
@@ -178,11 +178,13 @@
       box.ownerDocument.querySelector('.rtime').hidden = !round;
       var pax = +$('pax').value, bags = +$('bags').value, stops = +$('stops').value;
       var veh = Math.max(Math.ceil(pax / car.seats), car.bags ? Math.ceil(bags / car.bags) : 1, 1);
-      var quote = !car.price;
-      var rows = [[T.vehicle + ' · ' + car.name, quote ? T.quote : car.price]];
+      var zone = $('zone') ? $('zone').value : 'A', zr = ZONES[car.key] && ZONES[car.key][zone];
+      var base = zr ? zr[0] : car.price;
+      var quote = !base;
+      var rows = [[T.vehicle + ' · ' + car.name, quote ? T.quote : base]];
       if (stops) rows.push([T.l_stops + ' × ' + stops, stops * P.STOP]);
       if (night($('time').value)) rows.push([T.l_night, P.NIGHT]);
-      if (round) rows.push([T.l_rt, P.RT]);
+      if (round) rows.push([T.l_rt, zr ? zr[1] - zr[0] : P.RT]);
       if (round && night($('rtime').value)) rows.push([T.l_rnight, P.NIGHT]);
       var per = rows.reduce(function (s, r) { return s + (typeof r[1] === 'number' ? r[1] : 0); }, 0);
       if (veh > 1) rows.push([T.l_veh, '× ' + veh]);
@@ -197,13 +199,13 @@
       var save = box.querySelector('.calc-save');
       save.style.display = (quote || !car.reg) ? 'none' : '';
       if (car.reg) {
-        var reg = per - car.price + car.reg;
+        var reg = per - base + car.reg;
         box.querySelector('.js-reg').textContent = usd(reg * veh);
         box.querySelector('.js-save').textContent = usd((reg - per) * veh);
       }
       var vn = box.querySelector('.calc-veh'); vn.hidden = veh < 2; vn.textContent = T.veh_note.replace('{n}', veh).replace('{p}', car.seats).replace('{b}', car.bags || '—');
       var q = new URLSearchParams({ plan: 'std', vehicle: car.key, airport: $('airport').value, dir: $('dir').value,
-        pax: pax, bags: bags, stops: stops, rt: round ? 1 : 0, time: $('time').value, est: quote ? 'quote' : total, veh: veh });
+        zone: zone, pax: pax, bags: bags, stops: stops, rt: round ? 1 : 0, time: $('time').value, est: quote ? 'quote' : total, veh: veh });
       box.querySelector('.js-book').href = f.dataset.book + '?' + q.toString();
     };
     f.addEventListener('input', calc); f.addEventListener('change', calc); calc();

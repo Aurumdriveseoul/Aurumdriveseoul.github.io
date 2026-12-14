@@ -859,3 +859,7 @@ thead th{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var
   .hj-band{display:none}
 }
 @media (prefers-reduced-motion:reduce){.hj-dot{animation:none}}
+.zt th.zh{text-align:center}
+.zt th.zh small{display:block;font-weight:400;font-size:.78rem;color:var(--muted);margin-top:2px}
+.zt td small{color:var(--muted);font-size:.78rem}
+@media (max-width:640px){.zt th,.zt td{padding:10px 5px;font-size:.8rem}.zt td small,.zt th.zh small{font-size:.66rem}.zt tbody th{min-width:64px}}
