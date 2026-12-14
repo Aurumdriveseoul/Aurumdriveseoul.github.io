@@ -355,3 +355,24 @@
   };
   w.addEventListener('change', upd); w.addEventListener('input', upd); upd();
 })();
+
+/* "Book this vehicle": open the home booking form with the vehicle chosen */
+(function () {
+  var f = document.getElementById('quick-book');
+  if (!f) return;
+  var pick = function (k) {
+    var s = f.elements['Vehicle'];
+    if (!s || !k) return;
+    for (var i = 0; i < s.options.length; i++) if (s.options[i].dataset.key === k) {
+      s.selectedIndex = i; s.dispatchEvent(new Event('change', { bubbles: true })); break;
+    }
+  };
+  var go = function () { f.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+  var q = new URLSearchParams(location.search).get('vehicle');
+  if (q) { pick(q); setTimeout(go, 60); }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-vehicle]');
+    if (!a) return;
+    e.preventDefault(); pick(a.dataset.vehicle); go();
+  });
+})();
