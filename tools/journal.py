@@ -198,6 +198,9 @@ def build():
         open(f"{p}journal/index.html", "w", encoding="utf8").write(page(code, head, main))
         urls.append((abs_url, posts[0]["date"] if posts else ""))
 
+    for code in LANGS:
+        home_strip(code, posts)
+
     # nav link on every en/ko page
     added = 0
     for root, dirs, files in os.walk("."):
@@ -218,6 +221,26 @@ def build():
     sm = sm.replace("</urlset>", entries + "</urlset>")
     open("sitemap.xml", "w", encoding="utf8").write(sm)
     print(f"posts: {len(posts)}, pages: {len(urls)}, nav links added: {added}")
+
+
+STRIP_TXT = {"en": ("AURUM Journal", "See all"), "ko": ("AURUM 매거진", "전체 보기")}
+
+
+def home_strip(code, posts):
+    """Latest posts as a swipeable strip on the home page (mobile: right under the booking card;
+    desktop: a band above the vehicle showroom). Re-generated on every run."""
+    L = LANGS[code]; p = L["prefix"]; base = f"/{p}journal/"
+    head, all_ = STRIP_TXT[code]
+    items = "".join(f'''<a class="hj-item" href="{base}{o['slug']}/"><img src="/assets/journal/{o[code]['slides'][0]['img']}.webp" alt="" width="1080" height="1080" loading="lazy" decoding="async"><span class="hj-t">{esc(o[code]['title'])}</span></a>''' for o in posts[:8])
+    inner = f'<div class="hj-head"><span class="hj-label"><span class="hj-dot" aria-hidden="true"></span>{head}</span><a class="hj-all" href="{base}">{all_} &#8250;</a></div><div class="hj-row">{items}</div>'
+    path = f"{p}index.html"
+    s = open(path, encoding="utf8").read()
+    s = re.sub(r"<!--journal-strip-->.*?<!--/journal-strip-->\n?", "", s, flags=re.S)
+    mob = f'<!--journal-strip--><div class="hero-journal hj-mobile">{inner}</div><!--/journal-strip-->\n    '
+    desk = f'<!--journal-strip--><section class="hj-band"><div class="wrap hero-journal">{inner}</div></section><!--/journal-strip-->\n'
+    s = s.replace('<p class="lead">', mob + '<p class="lead">', 1)
+    s = s.replace('<section class="showroom"', desk + '<section class="showroom"', 1)
+    open(path, "w", encoding="utf8").write(s)
 
 
 if __name__ == "__main__":
