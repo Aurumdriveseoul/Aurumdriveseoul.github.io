@@ -1,5 +1,155 @@
 [
  {
+  "slug": "group-of-7-staria-carnival",
+  "date": "2026-12-16",
+  "instagram": "https://www.instagram.com/aurumdrive.seoul/",
+  "en": {
+   "title": "Seven of you? Ride in one van",
+   "excerpt": "Hyundai Staria or Kia Carnival Hi-Limousine: two ways to bring a group of up to 7 from the airport to Seoul together.",
+   "slides": [
+    {
+     "img": "staria-exterior",
+     "kicker": "AURUM JOURNAL",
+     "head": "Group of 7?\nOne van is enough",
+     "text": ""
+    },
+    {
+     "img": "staria-seats",
+     "kicker": "01  HYUNDAI STARIA",
+     "head": "7 people, 7 bags",
+     "text": "Wide rear seats and big windows. Everyone sits together, with a bag each."
+    },
+    {
+     "img": "carnival-seats",
+     "kicker": "02  CARNIVAL HI-LIMOUSINE",
+     "head": "A high roof and soft seats",
+     "text": "Up to 7 passengers, with quilted seats and armrests for the drive into Seoul."
+    },
+    {
+     "cta": true,
+     "kicker": "03  YOUR GROUP",
+     "head": "Tell us how many\nyou are",
+     "text": "Send your group size, bags and flight number on WhatsApp, KakaoTalk or LINE."
+    }
+   ],
+   "body": [
+    "Traveling with family or friends is more fun when nobody gets split up at the airport. With up to 7 people, you don't need two cars: one van takes you all from Incheon or Gimpo to Seoul.",
+    "The Hyundai Staria carries up to 7 passengers and 7 bags, so it is an easy choice when everyone has a suitcase. The Kia Carnival Hi-Limousine also takes up to 7, with a raised roof and quilted seats. If you have a lot of luggage, tell us the number of bags first and we help you choose.",
+    "Either way, the price is fixed per vehicle, not per person. We track your flight, the first 60 minutes of waiting are free, and your English-speaking driver meets you with a name sign. Message us with your date and flight number to book."
+   ]
+  },
+  "ko": {
+   "title": "일행이 7명이라면, 밴 한 대로 같이 가요",
+   "excerpt": "현대 스타리아와 기아 카니발 하이리무진. 최대 7명이 공항에서 서울까지 한 차로 이동하는 두 가지 방법이에요.",
+   "slides": [
+    {
+     "img": "staria-exterior",
+     "kicker": "AURUM JOURNAL",
+     "head": "일행이 7명?\n밴 한 대면 충분해요",
+     "text": ""
+    },
+    {
+     "img": "staria-seats",
+     "kicker": "01  현대 스타리아",
+     "head": "7명, 캐리어 7개",
+     "text": "넓은 뒷좌석과 큰 창문. 짐 하나씩 챙겨서 다 같이 앉아 가요."
+    },
+    {
+     "img": "carnival-seats",
+     "kicker": "02  카니발 하이리무진",
+     "head": "높은 천장, 푹신한 시트",
+     "text": "최대 7명까지, 퀼팅 시트와 팔걸이가 있어 서울까지 편안해요."
+    },
+    {
+     "cta": true,
+     "kicker": "03  예약하기",
+     "head": "몇 명인지\n알려주세요",
+     "text": "인원, 짐 개수, 항공편명을 WhatsApp·카카오톡·LINE으로 보내주세요."
+    }
+   ],
+   "body": [
+    "가족이나 친구와 함께 온 여행, 공항에서부터 차를 나눠 타면 아쉽죠. 7명까지는 차 두 대가 필요 없어요. 밴 한 대로 인천공항이나 김포공항에서 서울까지 다 같이 이동할 수 있어요.",
+    "현대 스타리아는 최대 7명, 캐리어 7개까지 실을 수 있어서 각자 짐이 하나씩 있을 때 딱 좋아요. 기아 카니발 하이리무진도 최대 7명까지 탈 수 있고, 높은 천장과 퀼팅 시트가 매력이에요. 짐이 많다면 개수를 먼저 알려주세요. 어떤 차가 맞을지 같이 골라드릴게요.",
+    "어떤 차를 고르셔도 요금은 1인당이 아니라 차량당 고정이에요. 항공편을 실시간으로 확인하고, 첫 60분 대기는 무료예요. 영어 가능한 기사가 이름 팻말을 들고 기다려요. 날짜와 항공편명을 메시지로 보내주시면 예약을 도와드릴게요."
+   ]
+  }
+ },
+ {
+  "slug": "incheon-arrival-cybertruck",
+  "date": "2026-12-15",
+  "instagram": "https://www.instagram.com/aurumdrive.seoul/",
+  "en": {
+   "title": "Bus queue or Cybertruck? Two ways to land in Korea",
+   "excerpt": "Your friend drags 4 big suitcases through sub-zero wind to wait for the airport bus. You open the door of a black Cybertruck. Real arrivals at Incheon.",
+   "slides": [
+    {
+     "img": "incheon-arrival-suitcases-hd",
+     "kicker": "AURUM JOURNAL",
+     "head": "Bus queue\nor Cybertruck?",
+     "text": ""
+    },
+    {
+     "img": "incheon-arrival-suitcases-hd",
+     "kicker": "01  THEIR ARRIVAL",
+     "head": "4 suitcases, sub-zero wind",
+     "text": "Dragging heavy bags to the bus stop and waiting in the cold after a long flight."
+    },
+    {
+     "img": "incheon-arrival-photo-hd",
+     "kicker": "02  YOUR ARRIVAL",
+     "head": "Open the door, strike a pose",
+     "text": "Your driver loads the bags and shows you the best angle for the photo."
+    },
+    {
+     "cta": true,
+     "kicker": "03  YOUR TURN",
+     "head": "Land at Incheon,\nskip the queue",
+     "text": "Fixed price per vehicle, English-speaking driver. Book on WhatsApp or Instagram."
+    }
+   ],
+   "body": [
+    "When your friend lands in Korea, the story often goes like this: four big suitcases, a sub-zero wind outside the terminal and a long wait for the airport bus.",
+    "When you land with AURUM, it goes differently. Your driver is waiting at Incheon, the bags go into the covered rear bed, and you open the door of a black Cybertruck. Before you set off, ask your driver which angle makes the best photo. They know.",
+    "These photos are from real pickups at Incheon Airport this week. The Cybertruck takes up to 4 passengers and 8 suitcases, at one fixed price per vehicle."
+   ]
+  },
+  "ko": {
+   "title": "공항버스 줄 vs 사이버트럭, 한국 도착하는 두 가지 방법",
+   "excerpt": "친구는 영하의 바람 속에 큰 캐리어 4개를 끌고 공항버스를 기다리고, 나는 검은 사이버트럭 문을 엽니다. 인천공항 실제 픽업 사진.",
+   "slides": [
+    {
+     "img": "incheon-arrival-suitcases-hd",
+     "kicker": "AURUM JOURNAL",
+     "head": "공항버스 줄,\n아니면 사이버트럭?",
+     "text": ""
+    },
+    {
+     "img": "incheon-arrival-suitcases-hd",
+     "kicker": "01  친구의 도착",
+     "head": "캐리어 4개, 영하의 바람",
+     "text": "긴 비행 끝에 무거운 짐을 끌고 추운 정류장에서 공항버스를 기다려요."
+    },
+    {
+     "img": "incheon-arrival-photo-hd",
+     "kicker": "02  나의 도착",
+     "head": "문 열고, 포즈 한 번",
+     "text": "짐은 기사님이 싣고, 사진이 가장 잘 나오는 각도도 알려 드려요."
+    },
+    {
+     "cta": true,
+     "kicker": "03  다음은 당신 차례",
+     "head": "인천공항 도착,\n줄 서지 마세요",
+     "text": "차량당 고정 요금, 영어 가능 기사. 왓츠앱이나 인스타그램으로 예약하세요."
+    }
+   ],
+   "body": [
+    "친구가 한국에 도착하면 보통 이렇습니다. 큰 캐리어 4개, 터미널 밖 영하의 바람, 그리고 하염없이 기다리는 공항버스.",
+    "AURUM과 함께라면 다릅니다. 인천공항에서 기사님이 기다리고 있고, 짐은 덮개 있는 뒤 적재함에 싣고, 나는 검은 사이버트럭 문을 열면 끝. 출발 전에 어느 각도가 제일 잘 나오는지 기사님께 물어보세요. 다 알고 있어요.",
+    "이번 주 인천공항 실제 픽업 사진이에요. 사이버트럭은 최대 4명, 캐리어 8개까지 탈 수 있고 요금은 차량당 고정입니다."
+   ]
+  }
+ },
+ {
   "slug": "seoul-to-gangwon-day-trip",
   "date": "2026-12-14",
   "instagram": "https://www.instagram.com/aurumdrive.seoul/",

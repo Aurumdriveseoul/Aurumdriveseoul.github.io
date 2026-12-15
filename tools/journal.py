@@ -26,11 +26,21 @@ LANGS = {
            "date_fmt": lambda d: f"{d.year}년 {d.month}월 {d.day}일", "og_locale": "ko_KR"},
 }
 IG = "https://www.instagram.com/aurumdrive.seoul/"
+# Languages whose journal pages are not generated here; pages that exist on disk stay linked.
+OTHER = [("ja", "ja"), ("zh", "zh-Hans"), ("tw", "zh-Hant"), ("ar", "ar"), ("hi", "hi")]
 esc = lambda s: html.escape(s, quote=True)
 br = lambda s: esc(s).replace("\n", "<br>")
 
 
-def shell(code):
+def other_path(d, slug=""):
+    """Best journal URL for a non-generated language: the post, else its list page, else its home."""
+    for path in ([f"{d}/journal/{slug}/"] if slug else []) + [f"{d}/journal/"]:
+        if os.path.exists(path + "index.html"):
+            return "/" + path
+    return f"/{d}/"
+
+
+def shell(code, slug=""):
     """Header and footer taken from the FAQ page of that language."""
     p = LANGS[code]["prefix"]
     s = open(f"{p}faq/index.html", encoding="utf8").read()
@@ -42,10 +52,10 @@ def shell(code):
     top = s[s.find("<body"):s.find("<main")]
     bottom = s[s.find("</main>") + len("</main>"):]
     top = top.replace(' aria-current="page"', "")
-    # language switchers: only en/ko have a journal; others go to their home page
+    # language switchers: en/ko go to the journal list, others to their version of the page
     def relang(chunk):
         chunk = chunk.replace('href="/faq/" hreflang', 'href="/journal/" hreflang').replace('href="/ko/faq/" hreflang', 'href="/ko/journal/" hreflang')
-        chunk = re.sub(r'href="/(ja|zh|tw|ar|hi)/faq/" hreflang', r'href="/\1/" hreflang', chunk)
+        chunk = re.sub(r'href="/(ja|zh|tw|ar|hi)/faq/" hreflang', lambda m: f'href="{other_path(m.group(1), slug)}" hreflang', chunk)
         return chunk
     top, bottom = relang(top), relang(bottom)
     # mark the journal link in the nav as current
@@ -67,13 +77,16 @@ def add_nav_link(path, code):
     return False
 
 
-def head_html(code, title, desc, url, image, alt_en, alt_ko, ld):
+def head_html(code, title, desc, url, image, alt_en, alt_ko, ld, slug=""):
     L = LANGS[code]
+    tail = f"journal/{slug}/" if slug else "journal/"
+    alts = "".join(f'<link rel="alternate" hreflang="{h}" href="{SITE}/{d}/{tail}">' for d, h in OTHER
+                   if os.path.exists(f"{d}/{tail}index.html"))
     h, css, icons, fonts, verif, _, _ = shell(code)
     return f"""{h}<title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">
-<link rel="alternate" hreflang="en" href="{alt_en}"><link rel="alternate" hreflang="ko" href="{alt_ko}"><link rel="alternate" hreflang="x-default" href="{alt_en}">
+<link rel="alternate" hreflang="en" href="{alt_en}"><link rel="alternate" hreflang="ko" href="{alt_ko}">{alts}<link rel="alternate" hreflang="x-default" href="{alt_en}">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0d0e11">
 <meta property="og:type" content="article">
@@ -140,8 +153,8 @@ document.querySelectorAll('[data-cn]').forEach(function (cn) {
 """
 
 
-def page(code, head, main, bottom_extra=""):
-    _, _, _, _, _, top, bottom = shell(code)
+def page(code, head, main, bottom_extra="", slug=""):
+    _, _, _, _, _, top, bottom = shell(code, slug)
     lang = LANGS[code]["lang"]
     return head + top + f'<main id="main">\n{main}\n</main>' + bottom.replace("</body>", bottom_extra + "</body>", 1)
 
@@ -174,7 +187,7 @@ def build():
                   "author": {"@type": "Organization", "name": "AURUM Premium Mobility Service", "url": SITE + "/"},
                   "publisher": {"@type": "Organization", "name": "AURUM Premium Mobility Service", "logo": {"@type": "ImageObject", "url": SITE + "/assets/icon-512.png"}}}
             head = head_html(code, f'{P["title"]} – AURUM', P["excerpt"], abs_url, image,
-                             f"{SITE}/journal/{post['slug']}/", f"{SITE}/ko/journal/{post['slug']}/", ld)
+                             f"{SITE}/journal/{post['slug']}/", f"{SITE}/ko/journal/{post['slug']}/", ld, post["slug"])
             main = f'''<header class="page-head jr-head"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/{p}">{L["home"]}</a><span aria-hidden="true">/</span><a href="{base}">{L["name"]}</a></nav></div></header>
 <section class="band jr-post"><div class="wrap jr-grid">
 <div class="jr-cn">{cardnews(code, post)}<p class="cn-hint">{L["swipe"]} &#8594;</p></div>
@@ -183,7 +196,7 @@ def build():
 </div></section>
 <section class="band jr-more"><div class="wrap"><h2>{L["more"]}</h2><div class="jr-minis">{more}</div></div></section>'''
             os.makedirs(f"{p}journal/{post['slug']}", exist_ok=True)
-            open(f"{p}journal/{post['slug']}/index.html", "w", encoding="utf8").write(page(code, head, main, CN_JS))
+            open(f"{p}journal/{post['slug']}/index.html", "w", encoding="utf8").write(page(code, head, main, CN_JS, post["slug"]))
             urls.append((abs_url, post["date"]))
 
         # list page
@@ -214,9 +227,9 @@ def build():
             if code and add_nav_link(path, code):
                 added += 1
 
-    # sitemap: drop old journal entries, add the current ones
+    # sitemap: drop old en/ko journal entries, add the current ones (other languages stay)
     sm = open("sitemap.xml", encoding="utf8").read()
-    sm = re.sub(r"<url><loc>[^<]*/journal/[^<]*</loc>.*?</url>\n?", "", sm, flags=re.S)
+    sm = re.sub(r"<url><loc>" + re.escape(SITE) + r"/(?:ko/)?journal/[^<]*</loc>.*?</url>\n?", "", sm, flags=re.S)
     entries = "".join(f"<url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls)
     sm = sm.replace("</urlset>", entries + "</urlset>")
     open("sitemap.xml", "w", encoding="utf8").write(sm)
