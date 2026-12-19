@@ -673,5 +673,80 @@
     "인원이 더 많다면 사이버트럭과 프리미엄 밴을 함께 예약하거나, 최대 10명까지 탈 수 있는 밴만 따로 예약할 수도 있어요."
    ]
   }
+ },
+ {
+  "slug": "winter-seoul-airport-pickup",
+  "date": "2026-12-20",
+  "instagram": "https://www.instagram.com/aurumdrive.seoul/",
+  "en": {
+   "title": "Winter in Seoul: skip the cold wait at the airport",
+   "excerpt": "Flying to Korea in winter? Meet your driver inside the arrivals hall and ride straight to your hotel, big suitcases included.",
+   "slides": [
+    {
+     "img": "gangwon-snow-road",
+     "kicker": "AURUM JOURNAL",
+     "head": "Winter in Korea,\nwithout the cold wait",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-hotel",
+     "kicker": "01  THE LUGGAGE",
+     "head": "Winter coats need big bags",
+     "text": "Thick clothes fill a suitcase fast. The Cybertruck takes up to 8 suitcases, and your driver helps you load them."
+    },
+    {
+     "img": "cybertruck-roof",
+     "kicker": "02  THE RIDE",
+     "head": "Watch the winter sky",
+     "text": "Sit back under the glass roof and enjoy the view on the way to your hotel."
+    },
+    {
+     "cta": true,
+     "kicker": "03  BOOK AHEAD",
+     "head": "Coming to Seoul\nthis winter?",
+     "text": "Send your date, flight number and hotel on WhatsApp, KakaoTalk or LINE."
+    }
+   ],
+   "body": [
+    "Winter in Korea is beautiful, but it can be very cold, especially if you are flying in from somewhere warm. Keep your coat, hat and gloves in your carry-on, so you can put them on before you leave the terminal.",
+    "With a pickup booked in advance, you do not need to stand outside looking for a bus or taxi. Your English-speaking driver meets you inside the arrivals hall with a name sign. Winter weather can delay flights, so we track yours and adjust the pickup time to your actual landing. The first 60 minutes of waiting are free.",
+    "The Cybertruck carries up to 4 passengers and 8 suitcases, and we have vans for bigger groups. We pick you up at Incheon or Gimpo. Want to see snow? Ask us about a day trip to the mountains of Gangwon, where our cover photo was taken. Message us with your flight number to book."
+   ]
+  },
+  "ko": {
+   "title": "겨울 서울 여행, 공항에서 추위에 떨지 마세요",
+   "excerpt": "겨울에 한국에 오시나요? 입국장 안에서 기사를 만나 큰 캐리어까지 싣고 호텔로 바로 이동하세요.",
+   "slides": [
+    {
+     "img": "gangwon-snow-road",
+     "kicker": "AURUM JOURNAL",
+     "head": "겨울 한국 여행,\n추운 기다림 없이",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-hotel",
+     "kicker": "01  짐",
+     "head": "겨울옷은 부피가 크니까",
+     "text": "두꺼운 옷 몇 벌이면 캐리어가 금방 차죠. 사이버트럭에는 캐리어를 8개까지 실을 수 있고, 기사가 싣는 것도 도와드려요."
+    },
+    {
+     "img": "cybertruck-roof",
+     "kicker": "02  이동",
+     "head": "겨울 하늘을 보면서",
+     "text": "글라스 루프 아래 편하게 기대어 바깥 풍경을 보며 호텔까지 가세요."
+    },
+    {
+     "cta": true,
+     "kicker": "03  예약하기",
+     "head": "올겨울\n서울에 오시나요?",
+     "text": "날짜, 항공편명, 호텔 이름을 WhatsApp·카카오톡·LINE으로 보내주세요."
+    }
+   ],
+   "body": [
+    "한국의 겨울은 아름답지만 꽤 추워요. 따뜻한 나라에서 오신다면 더 춥게 느껴질 수 있어요. 외투와 모자, 장갑은 기내 가방에 넣어두셨다가 터미널을 나서기 전에 챙겨 입으세요.",
+    "픽업을 미리 예약해 두면 밖에서 버스나 택시를 찾아 기다리지 않아도 돼요. 영어 가능한 기사가 이름 팻말을 들고 입국장 안에서 맞이해요. 겨울에는 날씨 때문에 비행기가 늦어지기도 하죠. 항공편을 실시간으로 확인해서 실제 도착 시간에 맞춰 픽업 시간을 조정하고, 첫 60분 대기는 무료예요.",
+    "사이버트럭에는 최대 4명, 캐리어 8개까지 가능하고, 인원이 더 많다면 밴도 있어요. 인천공항과 김포공항 모두 모시러 가요. 눈 구경을 하고 싶다면 표지 사진을 찍은 강원도 산길로 떠나는 당일 여행도 문의해 주세요. 항공편명을 메시지로 보내주시면 예약을 도와드릴게요."
+   ]
+  }
  }
 ]
