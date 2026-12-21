@@ -823,5 +823,80 @@
     "항공편을 실시간으로 확인하고 첫 60분 대기는 무료라 서두르지 않으셔도 돼요. 인천공항과 김포공항 모두 차량당 정해진 요금 하나로 모시러 가요. WhatsApp, 카카오톡, LINE, WeChat, 인스타그램으로 메시지 주시면 예약을 도와드릴게요."
    ]
   }
+ },
+ {
+  "slug": "flight-delayed-flight-tracking-airport-pickup",
+  "date": "2026-12-22",
+  "instagram": "https://www.instagram.com/aurumdrive.seoul/",
+  "en": {
+   "title": "Flight delayed? We track it for you",
+   "excerpt": "Delays happen. We follow your flight and adjust the pickup time, so your driver is there when you land at Incheon or Gimpo.",
+   "slides": [
+    {
+     "img": "incheon-arrival-suitcases-hd",
+     "kicker": "AURUM JOURNAL",
+     "head": "Flight delayed?\nYour driver still waits",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-roof",
+     "kicker": "01  FLIGHT TRACKING",
+     "head": "We watch your flight",
+     "text": "Send us your flight number once. If you land late or early, we change the pickup time for you."
+    },
+    {
+     "img": "cybertruck-hotel",
+     "kicker": "02  FREE WAITING",
+     "head": "60 minutes, no rush",
+     "text": "The first 60 minutes of waiting are free, so immigration and baggage claim are not a race."
+    },
+    {
+     "cta": true,
+     "kicker": "03  BOOK YOUR RIDE",
+     "head": "Book once,\nland stress-free",
+     "text": "Send your date, flight number and hotel on WhatsApp, KakaoTalk or LINE."
+    }
+   ],
+   "body": [
+    "A late departure, a long hold before landing, a slow line at immigration. Long trips often change at the last minute, and many travelers worry that their car will leave without them. With AURUM, you do not need to send updates from the plane.",
+    "When you book, just tell us your flight number. We track your flight, so if it lands late or early we move the pickup time to match. Your English-speaking driver meets you in the arrivals hall with a name sign, and the first 60 minutes of waiting after landing are free.",
+    "We pick you up at Incheon and Gimpo, with one fixed price per vehicle. The Cybertruck carries up to 4 passengers and 8 suitcases, and for bigger groups we have vans. Message us on WhatsApp, KakaoTalk, LINE, WeChat or Instagram to book."
+   ]
+  },
+  "ko": {
+   "title": "비행기가 늦어져도 괜찮아요, 항공편을 확인하고 있어요",
+   "excerpt": "지연은 언제든 생길 수 있어요. 항공편을 실시간으로 확인하고 픽업 시간을 맞춰서, 인천이나 김포에 도착하실 때 기사가 기다리고 있어요.",
+   "slides": [
+    {
+     "img": "incheon-arrival-suitcases-hd",
+     "kicker": "AURUM JOURNAL",
+     "head": "비행기가 늦어져도,\n기사는 기다려요",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-roof",
+     "kicker": "01  항공편 확인",
+     "head": "항공편을 지켜보고 있어요",
+     "text": "항공편명만 한 번 알려주세요. 일찍 오시든 늦게 오시든 픽업 시간을 맞춰드려요."
+    },
+    {
+     "img": "cybertruck-hotel",
+     "kicker": "02  무료 대기",
+     "head": "60분, 천천히 나오세요",
+     "text": "첫 60분 대기는 무료라 입국 심사와 짐 찾기를 서두르지 않으셔도 돼요."
+    },
+    {
+     "cta": true,
+     "kicker": "03  예약하기",
+     "head": "한 번 예약하고,\n편하게 도착하세요",
+     "text": "날짜, 항공편명, 호텔 이름을 WhatsApp·카카오톡·LINE으로 보내주세요."
+    }
+   ],
+   "body": [
+    "출발이 늦어지거나, 착륙 전에 하늘에서 오래 돌거나, 입국 심사 줄이 길 때도 있죠. 긴 여행은 마지막에 일정이 바뀌는 일이 많아서, 차가 먼저 떠나버릴까 걱정하는 분들이 많아요. AURUM과 함께라면 기내에서 따로 연락하지 않으셔도 돼요.",
+    "예약하실 때 항공편명만 알려주세요. 항공편을 실시간으로 확인해서 늦게 또는 일찍 도착하면 픽업 시간을 맞춰드려요. 영어 가능한 기사가 이름 팻말을 들고 입국장에서 맞이하고, 도착 후 첫 60분 대기는 무료예요.",
+    "인천공항과 김포공항 모두 차량당 정해진 요금 하나로 모시러 가요. 사이버트럭은 최대 4명, 캐리어 8개까지 가능하고, 인원이 많으면 밴도 준비되어 있어요. WhatsApp, 카카오톡, LINE, WeChat, 인스타그램으로 메시지 주시면 예약을 도와드릴게요."
+   ]
+  }
  }
 ]
