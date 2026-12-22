@@ -898,5 +898,80 @@
     "인천공항과 김포공항 모두 차량당 정해진 요금 하나로 모시러 가요. 사이버트럭은 최대 4명, 캐리어 8개까지 가능하고, 인원이 많으면 밴도 준비되어 있어요. WhatsApp, 카카오톡, LINE, WeChat, 인스타그램으로 메시지 주시면 예약을 도와드릴게요."
    ]
   }
+ },
+ {
+  "slug": "book-airport-pickup-whatsapp-kakaotalk-line",
+  "date": "2026-12-23",
+  "instagram": "https://www.instagram.com/aurumdrive.seoul/",
+  "en": {
+   "title": "Book your airport pickup in one minute on WhatsApp, KakaoTalk or LINE",
+   "excerpt": "No forms, no app to download. Send one message with your flight details and we take care of the rest.",
+   "slides": [
+    {
+     "img": "cybertruck-palms",
+     "kicker": "AURUM JOURNAL",
+     "head": "Book in one minute,\nright from your chat app",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-night",
+     "kicker": "01  ONE MESSAGE",
+     "head": "Just send the basics",
+     "text": "Your date, flight number, hotel, and how many people and suitcases. That is all we need."
+    },
+    {
+     "img": "cybertruck-ambient",
+     "kicker": "02  WE CONFIRM",
+     "head": "We reply and plan the ride",
+     "text": "We suggest the right vehicle and track your flight, so your driver is there when you land."
+    },
+    {
+     "cta": true,
+     "kicker": "03  SAY HELLO",
+     "head": "Ready to book?\nSend us a message",
+     "text": "Message us on WhatsApp, KakaoTalk or LINE and book your ride to Seoul."
+    }
+   ],
+   "body": [
+    "Booking a car in a new country can feel like work: long forms, unfamiliar apps, unclear details. With AURUM, you book the way you already talk to friends, in a chat. We take bookings on WhatsApp, KakaoTalk, LINE, WeChat and Instagram.",
+    "In your first message, send your arrival date, flight number, hotel or address, and how many people and suitcases are coming. We reply with the right vehicle for your group: the Cybertruck for up to 4 passengers and 8 suitcases, or a van like the Staria or Solati for bigger groups. There is one fixed price per vehicle.",
+    "After that, you can relax. We track your flight, the first 60 minutes of waiting are free, and your English-speaking driver meets you with a name sign at Incheon or Gimpo. If anything changes, just send us a message in the same chat."
+   ]
+  },
+  "ko": {
+   "title": "WhatsApp·카카오톡·LINE으로 1분 만에 공항 픽업 예약하기",
+   "excerpt": "복잡한 양식도, 새 앱 설치도 필요 없어요. 항공편 정보를 메시지 하나로 보내주시면 나머지는 저희가 챙겨요.",
+   "slides": [
+    {
+     "img": "cybertruck-palms",
+     "kicker": "AURUM JOURNAL",
+     "head": "메신저로,\n1분 만에 예약해요",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-night",
+     "kicker": "01  메시지 한 번",
+     "head": "기본 정보만 보내주세요",
+     "text": "날짜, 항공편명, 호텔, 인원과 캐리어 개수만 알려주시면 충분해요."
+    },
+    {
+     "img": "cybertruck-ambient",
+     "kicker": "02  예약 확정",
+     "head": "답장 드리고 준비할게요",
+     "text": "일행에 맞는 차량을 안내해 드리고, 항공편을 확인해서 도착하실 때 기사가 기다리고 있어요."
+    },
+    {
+     "cta": true,
+     "kicker": "03  인사하기",
+     "head": "예약할 준비 되셨나요?\n메시지 주세요",
+     "text": "WhatsApp·카카오톡·LINE으로 메시지 주시면 서울까지 가는 차량을 예약해 드려요."
+    }
+   ],
+   "body": [
+    "낯선 나라에서 차를 예약하는 건 생각보다 번거롭죠. 긴 양식, 처음 보는 앱, 헷갈리는 조건까지요. AURUM은 친구랑 대화하듯 채팅으로 예약할 수 있어요. WhatsApp, 카카오톡, LINE, WeChat, 인스타그램으로 예약을 받고 있어요.",
+    "첫 메시지에 도착 날짜, 항공편명, 호텔이나 주소, 인원과 캐리어 개수를 보내주세요. 일행에 맞는 차량을 안내해 드려요. 최대 4명, 캐리어 8개까지는 사이버트럭, 인원이 더 많으면 스타리아나 쏠라티 같은 밴이 있어요. 요금은 차량당 정해진 요금 하나예요.",
+    "그다음엔 편하게 기다리시면 돼요. 항공편을 실시간으로 확인하고, 첫 60분 대기는 무료이며, 영어 가능한 기사가 이름 팻말을 들고 인천이나 김포공항에서 맞이해요. 일정이 바뀌면 같은 채팅방에 메시지만 남겨주세요."
+   ]
+  }
  }
 ]
