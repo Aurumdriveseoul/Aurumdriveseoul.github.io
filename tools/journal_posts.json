@@ -973,5 +973,80 @@
     "그다음엔 편하게 기다리시면 돼요. 항공편을 실시간으로 확인하고, 첫 60분 대기는 무료이며, 영어 가능한 기사가 이름 팻말을 들고 인천이나 김포공항에서 맞이해요. 일정이 바뀌면 같은 채팅방에 메시지만 남겨주세요."
    ]
   }
+ },
+ {
+  "slug": "how-meet-and-greet-works-incheon-gimpo",
+  "date": "2026-12-24",
+  "instagram": "https://www.instagram.com/aurumdrive.seoul/",
+  "en": {
+   "title": "How meet & greet works at Incheon and Gimpo",
+   "excerpt": "Your driver waits in the arrivals hall with your name sign, then walks you to the car. Here is what to expect after you land.",
+   "slides": [
+    {
+     "img": "incheon-arrival-photo-hd",
+     "kicker": "AURUM JOURNAL",
+     "head": "Meet & greet,\nstep by step",
+     "text": ""
+    },
+    {
+     "img": "incheon-arrival-suitcases-hd",
+     "kicker": "01  NAME SIGN",
+     "head": "Look for your name",
+     "text": "After you collect your bags, your English-speaking driver is waiting in the arrivals hall with a sign showing your name."
+    },
+    {
+     "img": "cybertruck-hotel",
+     "kicker": "02  TO THE CAR",
+     "head": "Straight to the car",
+     "text": "Your driver walks you to the car, your suitcases go in, and you are on your way to your hotel."
+    },
+    {
+     "cta": true,
+     "kicker": "03  BOOK NOW",
+     "head": "Landing soon?\nSend us a message",
+     "text": "Book your meet & greet pickup on WhatsApp, KakaoTalk or LINE."
+    }
+   ],
+   "body": [
+    "Walking out of arrivals in a new country can be the most stressful part of a trip. Which exit? Which taxi line? With AURUM meet & greet, you do not have to figure that out. Your English-speaking driver is already waiting for you in the arrivals hall at Incheon or Gimpo, holding a sign with your name.",
+    "We track your flight, so your driver knows when you actually land, even if you are early or late. Immigration and baggage claim can take time, and that is fine: the first 60 minutes of waiting are free. When you come out, just look for your name.",
+    "From there, your driver walks you to the car and you head into Seoul. The Cybertruck takes up to 4 passengers and 8 suitcases, and for bigger groups we have vans like the Staria and Solati. Book on WhatsApp, KakaoTalk, LINE, WeChat or Instagram."
+   ]
+  },
+  "ko": {
+   "title": "인천·김포공항 미트 앤 그리트, 이렇게 진행돼요",
+   "excerpt": "기사가 입국장에서 이름 팻말을 들고 기다리다가 차까지 함께 걸어가요. 도착 후 어떻게 진행되는지 알려드릴게요.",
+   "slides": [
+    {
+     "img": "incheon-arrival-photo-hd",
+     "kicker": "AURUM JOURNAL",
+     "head": "미트 앤 그리트,\n한 단계씩 알려드려요",
+     "text": ""
+    },
+    {
+     "img": "incheon-arrival-suitcases-hd",
+     "kicker": "01  이름 팻말",
+     "head": "내 이름을 찾아주세요",
+     "text": "짐을 찾고 나오시면 영어 가능한 기사가 입국장에서 이름이 적힌 팻말을 들고 기다리고 있어요."
+    },
+    {
+     "img": "cybertruck-hotel",
+     "kicker": "02  차량으로",
+     "head": "바로 차량으로 가요",
+     "text": "기사와 함께 차까지 걸어가서 캐리어를 싣고, 바로 호텔로 출발해요."
+    },
+    {
+     "cta": true,
+     "kicker": "03  예약하기",
+     "head": "곧 도착하시나요?\n메시지 주세요",
+     "text": "WhatsApp·카카오톡·LINE으로 미트 앤 그리트 픽업을 예약하세요."
+    }
+   ],
+   "body": [
+    "낯선 나라에서 입국장을 나서는 순간이 여행 중 가장 긴장되는 때일 수 있어요. 어느 출구로 나가야 할지, 택시는 어디서 타야 할지 고민되죠. AURUM 미트 앤 그리트라면 그런 걱정이 필요 없어요. 영어 가능한 기사가 인천이나 김포공항 입국장에서 이름이 적힌 팻말을 들고 먼저 기다리고 있어요.",
+    "항공편을 실시간으로 확인하기 때문에 비행기가 일찍 도착하든 늦게 도착하든 기사가 실제 도착 시간을 알고 있어요. 입국 심사와 짐 찾기에 시간이 걸려도 괜찮아요. 첫 60분 대기는 무료예요. 나오시면 이름만 찾아주세요.",
+    "그다음엔 기사와 함께 차까지 걸어가서 서울로 출발해요. 사이버트럭은 최대 4명, 캐리어 8개까지 탈 수 있고, 인원이 더 많으면 스타리아나 쏠라티 같은 밴도 있어요. WhatsApp, 카카오톡, LINE, WeChat, 인스타그램으로 예약하세요."
+   ]
+  }
  }
 ]
