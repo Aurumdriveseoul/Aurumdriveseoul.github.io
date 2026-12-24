@@ -1048,5 +1048,80 @@
     "그다음엔 기사와 함께 차까지 걸어가서 서울로 출발해요. 사이버트럭은 최대 4명, 캐리어 8개까지 탈 수 있고, 인원이 더 많으면 스타리아나 쏠라티 같은 밴도 있어요. WhatsApp, 카카오톡, LINE, WeChat, 인스타그램으로 예약하세요."
    ]
   }
+ },
+ {
+  "slug": "departure-day-hotel-to-incheon-airport",
+  "date": "2026-12-25",
+  "instagram": "https://www.instagram.com/aurumdrive.seoul/",
+  "en": {
+   "title": "Departure day: from your hotel to the airport",
+   "excerpt": "Your trip ends the easy way: your driver meets you at your hotel, loads your suitcases and takes you to Incheon or Gimpo.",
+   "slides": [
+    {
+     "img": "cybertruck-hotel",
+     "kicker": "AURUM JOURNAL",
+     "head": "Departure day,\nmade easy",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-roof",
+     "kicker": "01  HOTEL PICKUP",
+     "head": "We come to your hotel",
+     "text": "Your driver meets you at your hotel and loads your suitcases. The Cybertruck takes up to 4 passengers and 8 suitcases."
+    },
+    {
+     "img": "cybertruck-bridge",
+     "kicker": "02  TO THE AIRPORT",
+     "head": "Relax on the way",
+     "text": "Sit back and enjoy one last look at Seoul while we drive you to Incheon or Gimpo."
+    },
+    {
+     "cta": true,
+     "kicker": "03  BOOK NOW",
+     "head": "Flying home soon?\nSend us a message",
+     "text": "Book your hotel-to-airport ride on WhatsApp, KakaoTalk or LINE."
+    }
+   ],
+   "body": [
+    "The last day of a trip often feels rushed: checking out, packing the shopping bags, and finding a way to the airport with all your luggage. AURUM also drives you the other way, from your hotel in Seoul to Incheon or Gimpo Airport.",
+    "When you book, just tell us your hotel, your flight and how many people and bags you have. Your English-speaking driver meets you at the hotel and loads everything into the car. The Cybertruck takes up to 4 passengers and 8 suitcases, and for bigger groups we have vans like the Staria (7 people, 7 bags) and the Solati (10 people, 10 bags).",
+    "There is one fixed price per vehicle, so you know the cost before you go. You can also book your arrival and departure together. Message us on WhatsApp, KakaoTalk, LINE, WeChat or Instagram."
+   ]
+  },
+  "ko": {
+   "title": "출국하는 날, 호텔에서 공항까지 편하게",
+   "excerpt": "기사가 호텔로 찾아가 캐리어를 싣고 인천이나 김포공항까지 모셔다드려요. 여행의 마지막 날도 편하게 마무리하세요.",
+   "slides": [
+    {
+     "img": "cybertruck-hotel",
+     "kicker": "AURUM JOURNAL",
+     "head": "출국하는 날도\n편하게 떠나요",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-roof",
+     "kicker": "01  호텔 픽업",
+     "head": "호텔로 찾아가요",
+     "text": "기사가 호텔에서 기다렸다가 캐리어를 실어드려요. 사이버트럭은 최대 4명, 캐리어 8개까지 탈 수 있어요."
+    },
+    {
+     "img": "cybertruck-bridge",
+     "kicker": "02  공항으로",
+     "head": "편하게 쉬면서 가요",
+     "text": "인천이나 김포공항으로 가는 동안 편하게 앉아서 서울의 마지막 풍경을 즐기세요."
+    },
+    {
+     "cta": true,
+     "kicker": "03  예약하기",
+     "head": "곧 귀국하시나요?\n메시지 주세요",
+     "text": "WhatsApp·카카오톡·LINE으로 호텔→공항 이동을 예약하세요."
+    }
+   ],
+   "body": [
+    "여행 마지막 날은 늘 바쁘죠. 체크아웃하고, 쇼핑한 짐까지 챙기고, 무거운 캐리어를 들고 공항까지 가야 해요. AURUM은 반대 방향도 운행해요. 서울 호텔에서 인천이나 김포공항까지 모셔다드려요.",
+    "예약하실 때 호텔, 항공편, 인원과 짐 개수만 알려주세요. 영어 가능한 기사가 호텔에서 기다렸다가 짐을 모두 실어드려요. 사이버트럭은 최대 4명, 캐리어 8개까지 탈 수 있고, 인원이 더 많으면 스타리아(7명, 짐 7개)나 쏠라티(10명, 짐 10개) 같은 밴도 있어요.",
+    "차량당 정해진 요금 하나라서 출발 전에 비용을 미리 알 수 있어요. 도착과 출국 이동을 함께 예약하셔도 돼요. WhatsApp, 카카오톡, LINE, WeChat, 인스타그램으로 메시지 주세요."
+   ]
+  }
  }
 ]
