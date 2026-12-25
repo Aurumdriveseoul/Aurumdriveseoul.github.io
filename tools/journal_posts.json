@@ -1123,5 +1123,80 @@
     "차량당 정해진 요금 하나라서 출발 전에 비용을 미리 알 수 있어요. 도착과 출국 이동을 함께 예약하셔도 돼요. WhatsApp, 카카오톡, LINE, WeChat, 인스타그램으로 메시지 주세요."
    ]
   }
+ },
+ {
+  "slug": "shopping-day-seoul-hotel-drop-off",
+  "date": "2026-12-26",
+  "instagram": "https://www.instagram.com/aurumdrive.seoul/",
+  "en": {
+   "title": "Shopping day in Seoul: all your bags, one ride back to the hotel",
+   "excerpt": "Big shopping day? Your driver loads every bag and suitcase and takes you straight back to your hotel door.",
+   "slides": [
+    {
+     "img": "cybertruck-bed-shopping-bags",
+     "kicker": "AURUM JOURNAL",
+     "head": "Shopping day,\nno heavy lifting",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-loading-shopping-bags",
+     "kicker": "01  WE LOAD IT",
+     "head": "Every bag has a place",
+     "text": "Your driver loads the shopping bags and suitcases for you. The Cybertruck takes up to 4 passengers and 8 suitcases."
+    },
+    {
+     "img": "hotel-drop-off-shopping",
+     "kicker": "02  HOTEL DOOR",
+     "head": "Straight to your hotel",
+     "text": "No taxi queue and no carrying bags on the subway. We stop right at your hotel entrance."
+    },
+    {
+     "cta": true,
+     "kicker": "03  BOOK NOW",
+     "head": "Planning a shopping day?\nSend us a message",
+     "text": "Book a Day Trip by the hour on WhatsApp, KakaoTalk or LINE."
+    }
+   ],
+   "body": [
+    "Seoul is a great city for shopping, but the bags add up fast. After a few stores, carrying everything back to the hotel on the subway or squeezing it into a taxi is no fun.",
+    "With AURUM, your English-speaking driver takes care of it. Every bag and suitcase goes in the car, and you get out right at your hotel entrance. The Cybertruck takes up to 4 passengers and 8 suitcases. For bigger groups we have vans like the Staria (7 people, 7 bags) and the Solati (10 people, 10 bags).",
+    "Book a Day Trip by the hour and keep the same car and driver for your whole shopping day. Message us on WhatsApp, KakaoTalk, LINE, WeChat or Instagram."
+   ]
+  },
+  "ko": {
+   "title": "서울 쇼핑하는 날, 짐 걱정 없이 호텔까지",
+   "excerpt": "쇼핑백이 아무리 많아도 괜찮아요. 기사가 짐을 모두 실어서 호텔 입구까지 바로 모셔다드려요.",
+   "slides": [
+    {
+     "img": "cybertruck-bed-shopping-bags",
+     "kicker": "AURUM JOURNAL",
+     "head": "쇼핑하는 날,\n짐은 저희가 들게요",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-loading-shopping-bags",
+     "kicker": "01  짐 싣기",
+     "head": "쇼핑백도 캐리어도 다 실어요",
+     "text": "기사가 쇼핑백과 캐리어를 대신 실어드려요. 사이버트럭은 최대 4명, 캐리어 8개까지 탈 수 있어요."
+    },
+    {
+     "img": "hotel-drop-off-shopping",
+     "kicker": "02  호텔 앞까지",
+     "head": "호텔 입구에 바로 내려요",
+     "text": "택시 줄도, 지하철에서 짐 들고 다닐 일도 없어요. 호텔 입구 바로 앞에 세워드려요."
+    },
+    {
+     "cta": true,
+     "kicker": "03  예약하기",
+     "head": "쇼핑 계획 있으신가요?\n메시지 주세요",
+     "text": "WhatsApp·카카오톡·LINE으로 시간제 데이 트립을 예약하세요."
+    }
+   ],
+   "body": [
+    "서울은 쇼핑하기 정말 좋은 도시지만, 쇼핑백은 금방 늘어나요. 몇 군데만 들러도 짐을 들고 지하철을 타거나 택시에 다 싣기가 쉽지 않죠.",
+    "AURUM과 함께라면 영어 가능한 기사가 다 챙겨드려요. 쇼핑백과 캐리어를 모두 차에 싣고, 호텔 입구 바로 앞에 내려드려요. 사이버트럭은 최대 4명, 캐리어 8개까지 탈 수 있어요. 인원이 더 많으면 스타리아(7명, 짐 7개)나 쏠라티(10명, 짐 10개) 같은 밴도 있어요.",
+    "시간제 데이 트립으로 예약하시면 쇼핑하는 하루 동안 같은 차와 기사가 함께해요. WhatsApp, 카카오톡, LINE, WeChat, 인스타그램으로 메시지 주세요."
+   ]
+  }
  }
 ]

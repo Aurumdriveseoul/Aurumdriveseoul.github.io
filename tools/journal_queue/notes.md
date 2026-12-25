@@ -1,13 +1,8 @@
 # Photo sets waiting for the journal (real AURUM photos from the owner, Dec 2026)
-Use ONE set per day, in order (01, then 02, then 03). Use the files of a set together in that post.
+Use ONE set per day, in order (02, then 03). Use the files of a set together in that post.
 When a set has been used, delete its files from this folder and its section from this note.
 Write about what the photos show; do not name hotels or brands seen in the photos, and do not
 describe or identify the people in them (they are guests/family, shown from behind or small).
-
-## 01 — Evening hotel pickup in Seoul (01a–01d)
-The Cybertruck under a hotel entrance canopy at night. The driver loads a hard-shell suitcase and
-many shopping bags into the covered rear bed; guests get in through the doors (teal interior);
-guests walk into the hotel with their shopping. Good topic: shopping day / hotel drop-off with lots of bags.
 
 ## 02 — Cybertruck at night (02a–02b)
 02a: rooftop car park at night, bed light on, bed full of luggage and shopping bags, door open.
