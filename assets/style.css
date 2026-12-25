@@ -945,3 +945,4 @@ input[type=date]::-webkit-date-and-time-value,input[type=time]::-webkit-date-and
 .lg-tile[dir="rtl"] .lg-arrow{transform:translateY(-50%) scaleX(-1)}
 @media (min-width:700px){.lg-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.lg-tile{min-height:120px}.lg-name{font-size:1.8rem}}
 @media (max-width:699px){.lg-tile:not([data-lang="en"]){padding:16px 40px 16px 18px;min-height:88px}.lg-tile:not([data-lang="en"]) .lg-name{font-size:1.35rem;white-space:nowrap}.lg-arrow{inset-inline-end:14px}}
+.lang-gate[hidden]{display:none!important}
