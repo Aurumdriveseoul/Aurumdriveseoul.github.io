@@ -1198,5 +1198,80 @@
     "시간제 데이 트립으로 예약하시면 쇼핑하는 하루 동안 같은 차와 기사가 함께해요. WhatsApp, 카카오톡, LINE, WeChat, 인스타그램으로 메시지 주세요."
    ]
   }
+ },
+ {
+  "slug": "cybertruck-after-dark-night-ride-seoul",
+  "date": "2026-12-27",
+  "instagram": "https://www.instagram.com/aurumdrive.seoul/",
+  "en": {
+   "title": "The Cybertruck after dark: a night ride in Seoul",
+   "excerpt": "Bed lights on, bags loaded, a soft-lit cabin waiting. This is what an evening ride with AURUM looks like.",
+   "slides": [
+    {
+     "img": "cybertruck-night-mint-cabin",
+     "kicker": "AURUM JOURNAL",
+     "head": "The Cybertruck\nafter dark",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-night-rooftop-bed-light",
+     "kicker": "01  LIGHTS ON",
+     "head": "Bags in, lights on",
+     "text": "The bed lights up at night, so loading suitcases and shopping bags is easy. Up to 4 passengers and 8 suitcases."
+    },
+    {
+     "img": "cybertruck-night-mint-cabin",
+     "kicker": "02  CALM CABIN",
+     "head": "A soft-lit cabin",
+     "text": "Step in from the cold to a calm, softly lit cabin while the city lights go by."
+    },
+    {
+     "cta": true,
+     "kicker": "03  BOOK NOW",
+     "head": "Arriving or going out\nafter dark?",
+     "text": "Send us a message on WhatsApp, KakaoTalk or LINE to book your ride."
+    }
+   ],
+   "body": [
+    "Seoul looks different at night, and so does the Cybertruck. When the sun goes down, the bed lights come on and the cabin glows softly, so even a late ride feels relaxed.",
+    "Your English-speaking driver loads every suitcase and shopping bag for you. The Cybertruck takes up to 4 passengers and 8 suitcases. Landing late at Incheon or Gimpo? We track your flight, and the first 60 minutes of waiting are free.",
+    "Book an airport pickup or a Day Trip by the hour for your evening in Seoul. Message us on WhatsApp, KakaoTalk, LINE, WeChat or Instagram."
+   ]
+  },
+  "ko": {
+   "title": "밤의 사이버트럭, 서울 야간 라이드",
+   "excerpt": "짐칸 조명이 켜지고, 은은한 실내 조명이 기다리고 있어요. AURUM과 함께하는 저녁 라이드를 소개해요.",
+   "slides": [
+    {
+     "img": "cybertruck-night-mint-cabin",
+     "kicker": "AURUM JOURNAL",
+     "head": "밤에 만나는\n사이버트럭",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-night-rooftop-bed-light",
+     "kicker": "01  조명 ON",
+     "head": "짐 싣고, 조명 켜고",
+     "text": "밤에는 짐칸에 조명이 켜져서 캐리어와 쇼핑백도 편하게 실을 수 있어요. 최대 4명, 캐리어 8개까지 탈 수 있어요."
+    },
+    {
+     "img": "cybertruck-night-mint-cabin",
+     "kicker": "02  편안한 실내",
+     "head": "은은한 조명의 실내",
+     "text": "추운 밖에서 타자마자 은은한 조명의 편안한 실내가 맞아줘요. 창밖으로 서울 야경을 즐겨보세요."
+    },
+    {
+     "cta": true,
+     "kicker": "03  예약하기",
+     "head": "밤 도착, 밤 나들이\n메시지 주세요",
+     "text": "WhatsApp·카카오톡·LINE으로 편하게 예약하세요."
+    }
+   ],
+   "body": [
+    "서울은 밤이 되면 또 다른 모습이 되고, 사이버트럭도 마찬가지예요. 해가 지면 짐칸 조명이 켜지고 실내가 은은하게 빛나서, 늦은 시간에도 편안하게 이동할 수 있어요.",
+    "영어 가능한 기사가 캐리어와 쇼핑백을 모두 실어드려요. 사이버트럭은 최대 4명, 캐리어 8개까지 탈 수 있어요. 인천이나 김포에 늦게 도착하시나요? 항공편을 실시간으로 확인하고, 처음 60분 대기는 무료예요.",
+    "공항 픽업이나 시간제 데이 트립으로 서울의 저녁을 즐겨보세요. WhatsApp, 카카오톡, LINE, WeChat, 인스타그램으로 메시지 주세요."
+   ]
+  }
  }
 ]
