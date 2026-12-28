@@ -1348,5 +1348,80 @@
     "날짜와 시간, 인원만 알려주시면 저녁 일정을 맞춰 드릴게요. WhatsApp, 카카오톡, LINE, WeChat, 인스타그램으로 예약하세요."
    ]
   }
+ },
+ {
+  "slug": "gimpo-airport-pickup-seoul",
+  "date": "2026-12-29",
+  "instagram": "https://www.instagram.com/aurumdrive.seoul/",
+  "en": {
+   "title": "Flying into Gimpo? Your private ride into Seoul",
+   "excerpt": "International or domestic terminal, your driver meets you at Gimpo with a name sign and takes you straight to your hotel.",
+   "slides": [
+    {
+     "img": "cybertruck-bridge",
+     "kicker": "AURUM JOURNAL",
+     "head": "Flying into Gimpo?\nWe pick you up too",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-hotel-boarding",
+     "kicker": "01  BOTH TERMINALS",
+     "head": "International or domestic",
+     "text": "We serve both Gimpo terminals. Your driver tracks your flight and waits in arrivals with your name sign."
+    },
+    {
+     "img": "cybertruck-roof",
+     "kicker": "02  CLOSE TO THE CITY",
+     "head": "A short ride in",
+     "text": "Gimpo sits close to central Seoul, so you can relax in the car and be at your hotel soon after landing."
+    },
+    {
+     "cta": true,
+     "kicker": "03  BOOK NOW",
+     "head": "Landing at\nGimpo soon?",
+     "text": "Send your flight number on WhatsApp, KakaoTalk or LINE and we will be there."
+    }
+   ],
+   "body": [
+    "Not every trip to Seoul starts at Incheon. If your flight lands at Gimpo Airport, AURUM picks you up there too, at both the international and the domestic terminal.",
+    "Your English-speaking driver tracks your flight, so a delay is no problem, and the first 60 minutes of waiting are free. After you come out, look for the sign with your name. The Cybertruck takes up to 4 passengers and 8 suitcases, and for bigger groups we have the Staria, Carnival Hi-Limousine and Solati.",
+    "Gimpo is close to the city, so the ride to your hotel is short and easy. Book with your flight number on WhatsApp, KakaoTalk, LINE, WeChat or Instagram."
+   ]
+  },
+  "ko": {
+   "title": "김포공항으로 오시나요? 서울까지 프라이빗 픽업",
+   "excerpt": "국제선이든 국내선이든, 김포공항에서 기사가 이름 피켓을 들고 맞이해 호텔까지 바로 모셔다드려요.",
+   "slides": [
+    {
+     "img": "cybertruck-bridge",
+     "kicker": "AURUM JOURNAL",
+     "head": "김포공항 도착이세요?\n김포도 픽업해요",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-hotel-boarding",
+     "kicker": "01  두 터미널 모두",
+     "head": "국제선도, 국내선도",
+     "text": "김포공항 국제선과 국내선 터미널 모두 픽업해요. 기사가 항공편을 확인하고 이름 피켓을 들고 입국장에서 기다려요."
+    },
+    {
+     "img": "cybertruck-roof",
+     "kicker": "02  도심과 가까워요",
+     "head": "금방 도착해요",
+     "text": "김포는 서울 도심과 가까워서, 차에서 편하게 쉬다 보면 금방 호텔에 도착해요."
+    },
+    {
+     "cta": true,
+     "kicker": "03  예약하기",
+     "head": "곧 김포에\n도착하세요?",
+     "text": "WhatsApp·카카오톡·LINE으로 항공편 번호만 보내주세요."
+    }
+   ],
+   "body": [
+    "서울 여행이 꼭 인천공항에서 시작되는 건 아니죠. 김포공항에 도착하신다면 AURUM이 그곳에서도 픽업해요. 국제선과 국내선 터미널 모두 가능해요.",
+    "영어 가능한 기사가 항공편을 실시간으로 확인하니까 비행기가 늦어져도 괜찮고, 처음 60분 대기는 무료예요. 나오시면 이름이 적힌 피켓을 찾아주세요. 사이버트럭은 최대 4명, 캐리어 8개까지 실을 수 있고, 인원이 많다면 스타리아, 카니발 하이리무진, 쏠라티도 있어요.",
+    "김포는 도심과 가까워서 호텔까지 짧고 편하게 이동할 수 있어요. 항공편 번호와 함께 WhatsApp, 카카오톡, LINE, WeChat, 인스타그램으로 예약하세요."
+   ]
+  }
  }
 ]
