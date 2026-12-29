@@ -27,7 +27,7 @@ LANGS = {
 }
 IG = "https://www.instagram.com/aurumdrive.seoul/"
 # Languages whose journal pages are not generated here; pages that exist on disk stay linked.
-OTHER = [("ja", "ja"), ("zh", "zh-Hans"), ("tw", "zh-Hant"), ("ar", "ar"), ("hi", "hi")]
+OTHER = [("ja", "ja"), ("zh", "zh-Hans"), ("tw", "zh-Hant"), ("hk", "zh-HK"), ("ar", "ar"), ("hi", "hi")]
 esc = lambda s: html.escape(s, quote=True)
 br = lambda s: esc(s).replace("\n", "<br>")
 
@@ -55,7 +55,7 @@ def shell(code, slug=""):
     # language switchers: en/ko go to the journal list, others to their version of the page
     def relang(chunk):
         chunk = chunk.replace('href="/faq/" hreflang', 'href="/journal/" hreflang').replace('href="/ko/faq/" hreflang', 'href="/ko/journal/" hreflang')
-        chunk = re.sub(r'href="/(ja|zh|tw|ar|hi)/faq/" hreflang', lambda m: f'href="{other_path(m.group(1), slug)}" hreflang', chunk)
+        chunk = re.sub(r'href="/(ja|zh|tw|hk|ar|hi)/faq/" hreflang', lambda m: f'href="{other_path(m.group(1), slug)}" hreflang', chunk)
         return chunk
     top, bottom = relang(top), relang(bottom)
     # mark the journal link in the nav as current
@@ -223,7 +223,7 @@ def build():
             if f != "index.html":
                 continue
             path = os.path.join(root, f)[2:]
-            code = "ko" if path.startswith("ko/") else ("en" if not re.match(r"(ja|zh|tw|ar|hi)/", path) else None)
+            code = "ko" if path.startswith("ko/") else ("en" if not re.match(r"(ja|zh|tw|hk|ar|hi)/", path) else None)
             if code and add_nav_link(path, code):
                 added += 1
 
