@@ -1,3 +1,7 @@
+/* year-end SALE: Cybertruck USD120 until 2026-12-31 (KST); switches back to the listed price by itself */
+window.AURUM_SALE = { key: 'cybertruck', price: 120, end: Date.UTC(2026, 11, 31, 15, 0, 0) };
+window.aurumSale = function (key) { var S = window.AURUM_SALE; return S && key === S.key && Date.now() < S.end ? S.price : 0; };
+
 (function () {
   // Google Ads conversion tracking (booking request, WhatsApp, phone & other messengers)
   var AW = 'AW-18511694016', L = { book: 'EK-ZCIGXlcIdEMCRiPtE', wa: 'A1ftCISXlcIdEMCRiPtE', contact: 'YyYcCMTOkMIdEMCRiPtE' };
@@ -179,7 +183,7 @@
       var pax = +$('pax').value, bags = +$('bags').value, stops = +$('stops').value;
       var veh = Math.max(Math.ceil(pax / car.seats), car.bags ? Math.ceil(bags / car.bags) : 1, 1);
       var zone = $('zone') ? $('zone').value : 'A', zr = ZONES[car.key] && ZONES[car.key][zone];
-      var base = zr ? zr[0] : car.price;
+      var base = zr ? zr[0] : (window.aurumSale(car.key) || car.price);
       var quote = !base;
       var rows = [[T.vehicle + ' · ' + car.name, quote ? T.quote : base]];
       if (stops) rows.push([T.l_stops + ' × ' + stops, stops * P.STOP]);
@@ -333,7 +337,7 @@
   var v = b.elements['Vehicle'], p = b.elements['Plan'];
   if (!v || !p) return;
   var sync = function () {
-    var o = v.options[v.selectedIndex], price = o && o.dataset.price;
+    var o = v.options[v.selectedIndex], price = o && (window.aurumSale(o.dataset.key) || o.dataset.price);
     var t = p.options[0], lab = price ? 'USD' + price : p.dataset.quote;
     t.textContent = p.dataset.std + ' ' + lab;
     t.value = 'Transfer ' + (price ? 'USD' + price : 'price on request');
@@ -349,9 +353,15 @@
   var price = w.querySelector('.bw-price'), N = +w.dataset.night, est = w.elements['Estimated price'];
   var night = function (t) { if (!t) return false; var h = parseInt(t.split(':')[0], 10); return h < 6; };
   var upd = function () {
-    var v = w.elements['Vehicle'], o = v.options[v.selectedIndex], p = +o.dataset.price;
-    var txt = p ? 'USD' + (p + (night(w.elements['Time'].value) ? N : 0)) : w.dataset.quote;
-    price.textContent = txt; est.value = p ? txt : 'price on request';
+    var v = w.elements['Vehicle'], o = v.options[v.selectedIndex], p = +o.dataset.price, reg = p, sale = window.aurumSale(o.dataset.key);
+    if (sale) p = sale;
+    var add = night(w.elements['Time'].value) ? N : 0;
+    var txt = p ? 'USD' + (p + add) : w.dataset.quote;
+    price.innerHTML = '';
+    if (sale) { var b = document.createElement('span'); b.className = 'bw-sale'; b.textContent = 'SALE ~12/31'; price.appendChild(b);
+      var s = document.createElement('s'); s.textContent = 'USD' + (reg + add); price.appendChild(s); }
+    price.appendChild(document.createTextNode(txt));
+    est.value = p ? txt + (sale ? ' (SALE until 12/31)' : '') : 'price on request';
   };
   w.addEventListener('change', upd); w.addEventListener('input', upd); upd();
 })();
