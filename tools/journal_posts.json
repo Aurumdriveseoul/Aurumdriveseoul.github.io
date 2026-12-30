@@ -1498,5 +1498,80 @@
     "김포는 도심과 가까워서 호텔까지 짧고 편하게 이동할 수 있어요. 항공편 번호와 함께 WhatsApp, 카카오톡, LINE, WeChat, 인스타그램으로 예약하세요."
    ]
   }
+ },
+ {
+  "slug": "new-year-holiday-travel-seoul-airport-ride",
+  "date": "2026-12-31",
+  "instagram": "https://www.instagram.com/aurumdrive.seoul/",
+  "en": {
+   "title": "Holiday travel to Seoul: your airport ride, sorted early",
+   "excerpt": "Flying in for New Year or the holidays? Book your private airport pickup ahead and land with one thing less to think about.",
+   "slides": [
+    {
+     "img": "incheon-night-luggage",
+     "kicker": "AURUM JOURNAL",
+     "head": "Holiday trip to Seoul?\nBook your ride early",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-ambient",
+     "kicker": "01  NO RUSH ON ARRIVAL",
+     "head": "Your driver is already there",
+     "text": "We track your flight, so even if it lands late, your English-speaking driver waits in arrivals with your name sign. The first 60 minutes of waiting are free."
+    },
+    {
+     "img": "cybertruck-night-rooftop-bed-light",
+     "kicker": "02  ROOM FOR GIFTS",
+     "head": "Bags, gifts and all",
+     "text": "The Cybertruck takes up to 4 passengers and 8 suitcases, so holiday gifts and shopping bags come along too."
+    },
+    {
+     "cta": true,
+     "kicker": "03  BOOK NOW",
+     "head": "Coming for\nthe holidays?",
+     "text": "Send your dates and flight number on WhatsApp, KakaoTalk or LINE and your ride is set."
+    }
+   ],
+   "body": [
+    "Holidays are a favorite time to visit Seoul, and many travelers fly in around New Year. A little planning makes the trip easier, and your airport ride is the simplest thing to sort out before you leave home.",
+    "AURUM picks you up at Incheon or Gimpo. We track your flight, your English-speaking driver waits in arrivals with your name sign, and the first 60 minutes of waiting are free. The Cybertruck fits up to 4 passengers and 8 suitcases; for bigger families and groups there are the Alphard, Staria, Carnival Hi-Limousine and Solati. Want to see the city during your stay? Book a Day Trip by the hour.",
+    "Book ahead on WhatsApp, KakaoTalk, LINE, WeChat or Instagram with your dates and flight number. One fixed price per vehicle, and one less thing to worry about on your holiday."
+   ]
+  },
+  "ko": {
+   "title": "연말연시 서울 여행, 공항 픽업은 미리 예약하세요",
+   "excerpt": "새해나 연휴에 서울로 오시나요? 공항 프라이빗 픽업을 미리 예약하고 가벼운 마음으로 도착하세요.",
+   "slides": [
+    {
+     "img": "incheon-night-luggage",
+     "kicker": "AURUM JOURNAL",
+     "head": "연말연시 서울 여행?\n픽업은 미리 예약해요",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-ambient",
+     "kicker": "01  여유로운 도착",
+     "head": "기사가 먼저 기다려요",
+     "text": "항공편을 실시간으로 확인해서, 늦게 도착해도 영어 가능한 기사가 이름 피켓을 들고 입국장에서 기다려요. 처음 60분 대기는 무료예요."
+    },
+    {
+     "img": "cybertruck-night-rooftop-bed-light",
+     "kicker": "02  선물도 넉넉하게",
+     "head": "짐도, 선물도 함께",
+     "text": "사이버트럭은 최대 4명, 캐리어 8개까지 실을 수 있어서 연말 선물과 쇼핑백도 걱정 없어요."
+    },
+    {
+     "cta": true,
+     "kicker": "03  예약하기",
+     "head": "연휴에\n서울 오세요?",
+     "text": "WhatsApp·카카오톡·LINE으로 일정과 항공편 번호만 보내주세요."
+    }
+   ],
+   "body": [
+    "연말연시는 서울을 찾기 좋은 시기라 새해 즈음에 오시는 여행객이 많아요. 조금만 미리 준비하면 여행이 훨씬 편해지는데, 그중 가장 간단한 게 공항 픽업 예약이에요.",
+    "AURUM은 인천공항과 김포공항 모두 픽업해요. 항공편을 실시간으로 확인하고, 영어 가능한 기사가 이름 피켓을 들고 입국장에서 기다리며, 처음 60분 대기는 무료예요. 사이버트럭은 최대 4명, 캐리어 8개까지 탈 수 있고, 가족이나 단체라면 알파드, 스타리아, 카니발 하이리무진, 쏠라티도 있어요. 머무는 동안 서울을 둘러보고 싶다면 시간 단위 데이 트립도 예약할 수 있어요.",
+    "일정과 항공편 번호를 WhatsApp, 카카오톡, LINE, WeChat, 인스타그램으로 미리 보내주세요. 차량당 하나의 고정 요금으로, 연휴 여행의 걱정을 하나 덜어드릴게요."
+   ]
+  }
  }
 ]
