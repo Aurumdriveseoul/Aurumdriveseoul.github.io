@@ -1573,5 +1573,80 @@
     "일정과 항공편 번호를 WhatsApp, 카카오톡, LINE, WeChat, 인스타그램으로 미리 보내주세요. 차량당 하나의 고정 요금으로, 연휴 여행의 걱정을 하나 덜어드릴게요."
    ]
   }
+ },
+ {
+  "slug": "round-trip-airport-transfer-seoul",
+  "date": "2027-01-01",
+  "instagram": "https://www.instagram.com/aurumdrive.seoul/",
+  "en": {
+   "title": "Round trip: book your arrival and departure in one go",
+   "excerpt": "Starting the year with a trip to Seoul? Book your airport pickup and your ride back in one message, and both ends of your trip are covered.",
+   "slides": [
+    {
+     "img": "incheon-arrival-suitcases-hd",
+     "kicker": "AURUM JOURNAL",
+     "head": "Arrival and departure\nin one booking",
+     "text": ""
+    },
+    {
+     "img": "incheon-arrival-photo-hd",
+     "kicker": "01  DAY ONE",
+     "head": "Picked up on arrival",
+     "text": "We track your flight, and your English-speaking driver waits in arrivals at Incheon or Gimpo with your name sign. The first 60 minutes of waiting are free."
+    },
+    {
+     "img": "cybertruck-hotel",
+     "kicker": "02  LAST DAY",
+     "head": "Back to the airport",
+     "text": "On your last day, we pick you up at your hotel and take you and your bags back to the airport. The Cybertruck fits up to 4 passengers and 8 suitcases."
+    },
+    {
+     "cta": true,
+     "kicker": "03  BOOK BOTH",
+     "head": "Send both dates\nin one message",
+     "text": "Share your arrival and departure flights on WhatsApp, KakaoTalk or LINE and both rides are set."
+    }
+   ],
+   "body": [
+    "A new year is a great time to plan a trip to Seoul. If you already know your flights, you can book your airport pickup and your ride back to the airport at the same time, so both ends of the trip are taken care of before you leave home.",
+    "On arrival day, we track your flight and your English-speaking driver waits in arrivals at Incheon or Gimpo with your name sign, with the first 60 minutes of waiting free. On departure day, we pick you up at your hotel and drive you back to the airport. The Cybertruck takes up to 4 passengers and 8 suitcases; for families and groups there are the Alphard, Staria, Carnival Hi-Limousine and Solati.",
+    "Just send your arrival and departure flight numbers on WhatsApp, KakaoTalk, LINE, WeChat or Instagram. One fixed price per vehicle, and one booking for both rides."
+   ]
+  },
+  "ko": {
+   "title": "왕복 예약: 도착과 출국 픽업을 한 번에",
+   "excerpt": "새해 첫 서울 여행을 계획 중이신가요? 공항 픽업과 귀국길 공항 이동을 메시지 한 번으로 함께 예약하세요.",
+   "slides": [
+    {
+     "img": "incheon-arrival-suitcases-hd",
+     "kicker": "AURUM JOURNAL",
+     "head": "도착도, 출국도\n한 번에 예약해요",
+     "text": ""
+    },
+    {
+     "img": "incheon-arrival-photo-hd",
+     "kicker": "01  첫째 날",
+     "head": "도착하면 바로 픽업",
+     "text": "항공편을 실시간으로 확인하고, 영어 가능한 기사가 인천·김포공항 입국장에서 이름 피켓을 들고 기다려요. 처음 60분 대기는 무료예요."
+    },
+    {
+     "img": "cybertruck-hotel",
+     "kicker": "02  마지막 날",
+     "head": "공항까지 다시 모셔요",
+     "text": "마지막 날에는 호텔에서 픽업해서 짐과 함께 공항까지 모셔다드려요. 사이버트럭은 최대 4명, 캐리어 8개까지 실을 수 있어요."
+    },
+    {
+     "cta": true,
+     "kicker": "03  왕복 예약",
+     "head": "두 날짜를\n한 번에 보내주세요",
+     "text": "WhatsApp·카카오톡·LINE으로 도착편과 출국편만 알려주시면 왕복 예약 끝이에요."
+    }
+   ],
+   "body": [
+    "새해는 서울 여행을 계획하기 좋은 때예요. 항공편이 정해졌다면 공항 픽업과 귀국길 공항 이동을 한 번에 예약해 두세요. 출발 전에 여행의 시작과 끝이 모두 준비돼요.",
+    "도착하는 날에는 항공편을 실시간으로 확인하고, 영어 가능한 기사가 인천·김포공항 입국장에서 이름 피켓을 들고 기다려요. 처음 60분 대기는 무료예요. 출국하는 날에는 호텔에서 픽업해 공항까지 모셔다드려요. 사이버트럭은 최대 4명, 캐리어 8개까지 탈 수 있고, 가족이나 단체라면 알파드, 스타리아, 카니발 하이리무진, 쏠라티도 있어요.",
+    "도착편과 출국편 번호를 WhatsApp, 카카오톡, LINE, WeChat, 인스타그램으로 보내주세요. 차량당 하나의 고정 요금으로, 예약 한 번에 왕복 이동까지 해결돼요."
+   ]
+  }
  }
 ]
