@@ -1648,5 +1648,80 @@
     "도착편과 출국편 번호를 WhatsApp, 카카오톡, LINE, WeChat, 인스타그램으로 보내주세요. 차량당 하나의 고정 요금으로, 예약 한 번에 왕복 이동까지 해결돼요."
    ]
   }
+ },
+ {
+  "slug": "family-trip-seoul-airport-transfer-kids",
+  "date": "2027-01-02",
+  "instagram": "https://www.instagram.com/aurumdrive.seoul/",
+  "en": {
+   "title": "Family trip to Seoul: one car for everyone and every bag",
+   "excerpt": "Travelling with kids? Skip the taxi line and the bus transfers. One private car takes the whole family and all the luggage from the airport to your hotel.",
+   "slides": [
+    {
+     "img": "cybertruck-palms",
+     "kicker": "AURUM JOURNAL",
+     "head": "Family trip to Seoul?\nOne car for all of you",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-hotel",
+     "kicker": "01  ALL THE BAGS",
+     "head": "Room for the luggage",
+     "text": "Strollers, suitcases, bags of snacks: the Cybertruck takes up to 4 passengers and 8 suitcases, so nothing has to stay behind."
+    },
+    {
+     "img": "staria-seats",
+     "kicker": "02  BIGGER FAMILY",
+     "head": "Need more seats?",
+     "text": "For larger families there are vans: Staria and Carnival Hi-Limousine seat 7, and the Solati takes up to 10 people."
+    },
+    {
+     "cta": true,
+     "kicker": "03  BOOK",
+     "head": "Tell us who's coming\nand we'll pick the car",
+     "text": "Send your flight, number of people and bags on WhatsApp, KakaoTalk or LINE, and add any special requests."
+    }
+   ],
+   "body": [
+    "Landing with kids after a long flight is tiring enough. A private car means no taxi line, no changing buses with suitcases, and no splitting the family into two cars. Everyone rides together from the airport straight to your hotel.",
+    "We track your flight, and your English-speaking driver waits in arrivals at Incheon or Gimpo with your name sign. The first 60 minutes of waiting are free, so there is time for the bathroom stop and the baggage carousel. The Cybertruck takes up to 4 passengers and 8 suitcases; for bigger families there are the Alphard, Staria, Carnival Hi-Limousine and Solati.",
+    "To book, send your flight number, how many adults and kids, and how many bags on WhatsApp, KakaoTalk, LINE, WeChat or Instagram. If you need something like a child seat, just mention it in your message. One fixed price per vehicle, not per person."
+   ]
+  },
+  "ko": {
+   "title": "아이와 함께하는 서울 가족여행: 온 가족과 짐을 한 차에",
+   "excerpt": "아이와 함께 여행하시나요? 택시 줄도, 버스 환승도 없이 차 한 대로 온 가족과 짐을 공항에서 호텔까지 모셔요.",
+   "slides": [
+    {
+     "img": "cybertruck-palms",
+     "kicker": "AURUM JOURNAL",
+     "head": "서울 가족여행,\n온 가족이 한 차로",
+     "text": ""
+    },
+    {
+     "img": "cybertruck-hotel",
+     "kicker": "01  짐 걱정 없이",
+     "head": "짐도 넉넉하게",
+     "text": "유모차, 캐리어, 간식 가방까지. 사이버트럭은 최대 4명, 캐리어 8개까지 실을 수 있어요."
+    },
+    {
+     "img": "staria-seats",
+     "kicker": "02  대가족이라면",
+     "head": "좌석이 더 필요하다면",
+     "text": "인원이 많다면 밴도 있어요. 스타리아와 카니발 하이리무진은 7명, 쏠라티는 최대 10명까지 탈 수 있어요."
+    },
+    {
+     "cta": true,
+     "kicker": "03  예약",
+     "head": "인원만 알려주시면\n차량은 저희가 골라드려요",
+     "text": "WhatsApp·카카오톡·LINE으로 항공편, 인원, 짐 개수와 요청사항을 보내주세요."
+    }
+   ],
+   "body": [
+    "긴 비행 끝에 아이와 함께 도착하면 그것만으로도 지치죠. 전용 차량이면 택시 줄을 설 필요도, 캐리어를 끌고 버스를 갈아탈 필요도, 가족이 두 차로 나눠 탈 필요도 없어요. 공항에서 호텔까지 온 가족이 함께 이동해요.",
+    "항공편을 실시간으로 확인하고, 영어 가능한 기사가 인천·김포공항 입국장에서 이름 피켓을 들고 기다려요. 처음 60분 대기는 무료라서 화장실에 들르고 짐을 찾을 여유도 충분해요. 사이버트럭은 최대 4명, 캐리어 8개까지 탈 수 있고, 가족이 많다면 알파드, 스타리아, 카니발 하이리무진, 쏠라티도 있어요.",
+    "항공편 번호와 어른·아이 인원, 짐 개수를 WhatsApp, 카카오톡, LINE, WeChat, 인스타그램으로 보내주세요. 유아용 카시트 같은 요청이 있으면 메시지에 함께 적어주세요. 1인당이 아닌 차량당 하나의 고정 요금이에요."
+   ]
+  }
  }
 ]
